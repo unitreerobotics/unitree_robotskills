@@ -1,0 +1,18 @@
+# Install from this skill directory: python -m pip install -r requirements.txt
+# Used so far: the robot side in the vendor Python environment on the NX (2026-11-14); the offline checks on Python 3.12 (laptop).
+# Robot side (NX, inside the vendor environment sourced from ~/r1d_s5/env.sh):
+numpy                 # all task modules
+scipy                 # kinematics (least_squares IK), grasp
+opencv-python         # edge_cam, perception/see.py (the NX stack ships its own cv2)
+# unitree_sdk2py      # controller/r1ctl_ff.py and the preflight motor check; on the NX it comes from the vendor environment.
+#                     # Elsewhere: unitree_sdk2py @ git+https://github.com/unitreerobotics/unitree_sdk2_python.git (the version on the robot was not recorded)
+# the perception service also needs the vendor camera stack (python package `ea`, from the same environment)
+
+# Laptop side:
+paramiko              # scripts/nx.py, nx_peek.py, nx_put.py (SSH to the NX)
+
+# Offline planner only (src/r1d_plates/planning, not needed to run the skill): the hexashell Isaac-Sim tree on
+# R1D_HEX_TREE (isaac.r1_grasp, tc_plate_skill, tc_handgeo, tc_home, tc_motion, r1_check, r1_sim, r1d_flags), PyYAML,
+# and R1D_URDF pointing at the official r1d.urdf with its meshes/ directory next to it.
+
+# Tests: pytest (optional; every test file also runs as a plain script: python tests/run_all.py)

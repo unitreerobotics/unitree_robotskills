@@ -1,0 +1,477 @@
+{
+ "ok": true,
+ "why": null,
+ "option": "waist",
+ "grasp_style": "sim side lip pinch (pitched)",
+ "plate": {
+  "name": "blue",
+  "c": [
+   0.503,
+   0.204
+  ],
+  "R": 0.1,
+  "rim": 0.0275,
+  "base_r": 0.09
+ },
+ "desk_floor_h": 0.755,
+ "lift": {
+  "height_now": 530.0,
+  "height": 550,
+  "z_top_manip": 0.45,
+  "in_range": true
+ },
+ "base": {
+  "drive_before_m": 0.0,
+  "turn_rad": 0.0,
+  "desk_edge_after_x": 0.347,
+  "robot_front_to_edge_m": 0.12
+ },
+ "waist": {
+  "yaw_rad": 0.4309,
+  "axis_xy_manip": [
+   0.0592,
+   0.0
+  ],
+  "limit_rad": 2.618,
+  "note": "r1ctl move targets 'waist':[yaw]; turn the waist with the arms at 'ready' before 'above'"
+ },
+ "plate_in_torso_frame": [
+  0.5476,
+  -0.0
+ ],
+ "neighbours_in_torso_frame": [
+  [
+   0.4321,
+   -0.2562,
+   0.0975,
+   0.025
+  ]
+ ],
+ "neighbour_clearance_at_insert_m": {
+  "left": [
+   0.2653
+  ],
+  "right": [
+   0.0225
+  ]
+ },
+ "grip": {
+  "open_robot": 2.037,
+  "closed_robot": 0.5,
+  "finger_q_open": 0.014,
+  "open_gap_mm": 26.0
+ },
+ "grasp": {
+  "left": {
+   "beta": 10.0,
+   "psi": 60.0,
+   "phi": 30.0,
+   "gap": 0.022,
+   "insert": 0.008,
+   "cs": 1,
+   "ugliness": 5.352,
+   "tcp_in": [
+    0.5624,
+    0.0904,
+    0.4713
+   ]
+  },
+  "right": {
+   "beta": 10.0,
+   "psi": 60.0,
+   "phi": 35.0,
+   "gap": 0.026,
+   "insert": 0.008,
+   "cs": -1,
+   "ugliness": 1.751,
+   "tcp_in": [
+    0.5314,
+    -0.0907,
+    0.4709
+   ]
+  }
+ },
+ "self_clearance_at_insert": {
+  "left_body": 0.1333,
+  "right_body": 0.1042,
+  "arm_arm": 0.2231,
+  "hand_arm": 0.2156,
+  "hand_hand": 0.1664,
+  "min": 0.1042
+ },
+ "validation": {
+  "ok": true,
+  "errors": [],
+  "n_errors": 0,
+  "min": {
+   "limit_margin": 0.0619,
+   "self": 0.1016,
+   "desk_hand": 0.0056,
+   "desk_link": 0.1003,
+   "rigid_mm": 0.6064,
+   "rigid_deg": 0.3515,
+   "plate_desk": 0.0,
+   "plate_body": 0.2992
+  }
+ },
+ "plate_after_drive": [
+  0.503,
+  0.204
+ ],
+ "scene": {
+  "desk_h": 0.755,
+  "desk_edge_x": 0.347,
+  "desk_edge_yaw": 0.0,
+  "lift_now": 530,
+  "target": "blue",
+  "plates": {
+   "blue": {
+    "c": [
+     0.503,
+     0.204
+    ],
+    "R": 0.1,
+    "rim": 0.0275,
+    "base_r": 0.09
+   },
+   "purple": {
+    "c": [
+     0.505,
+     -0.077
+    ],
+    "R": 0.0975,
+    "rim": 0.025,
+    "base_r": 0.08
+   }
+  }
+ },
+ "x_target": 0.5476,
+ "waypoints": [
+  {
+   "name": "ready",
+   "left": [
+    0.038,
+    0.735,
+    -0.028,
+    -0.108,
+    -0.053,
+    -0.287,
+    -0.173
+   ],
+   "right": [
+    0.038,
+    -0.735,
+    0.028,
+    -0.108,
+    0.053,
+    -0.287,
+    0.173
+   ],
+   "grip_left": 2.037,
+   "grip_right": 2.037,
+   "T": null,
+   "settle": 0.0,
+   "kind": "pre",
+   "held": false,
+   "note": "taught posture, forearms raised 0.00 rad (elbow) to clear the desk; jaws opening",
+   "waist": 0.4309
+  },
+  {
+   "name": "above",
+   "left": [
+    -0.5962,
+    0.5805,
+    -0.2197,
+    0.4583,
+    0.8678,
+    -0.6229,
+    -0.6169
+   ],
+   "right": [
+    -0.3802,
+    -0.5827,
+    0.3006,
+    -0.0877,
+    -0.9026,
+    0.0593,
+    0.8651
+   ],
+   "grip_left": 2.037,
+   "grip_right": 2.037,
+   "T": 6.0,
+   "settle": 0.0,
+   "kind": "above",
+   "held": false,
+   "note": "5 cm above the pre-grasp",
+   "waist": 0.4309
+  },
+  {
+   "name": "pre",
+   "left": [
+    -0.6023,
+    0.5337,
+    -0.2991,
+    0.6602,
+    1.0153,
+    -0.6581,
+    -0.3659
+   ],
+   "right": [
+    -0.3407,
+    -0.5566,
+    0.38,
+    0.056,
+    -0.9332,
+    0.0282,
+    0.6748
+   ],
+   "grip_left": 2.037,
+   "grip_right": 2.037,
+   "T": 3.2,
+   "settle": 0.0,
+   "kind": "near",
+   "held": false,
+   "note": "pre-grasp: jaws open beside the rim, 4 cm out along the approach",
+   "waist": 0.4309
+  },
+  {
+   "name": "insert",
+   "left": [
+    -0.8123,
+    0.4041,
+    -0.4072,
+    1.0601,
+    1.1417,
+    -0.6561,
+    -0.1369
+   ],
+   "right": [
+    -0.4813,
+    -0.4517,
+    0.4309,
+    0.348,
+    -0.9713,
+    -0.0235,
+    0.5579
+   ],
+   "grip_left": 2.037,
+   "grip_right": 2.037,
+   "T": 7.5,
+   "settle": 0.5,
+   "kind": "contact",
+   "held": false,
+   "note": "lower finger under the lip, upper over it",
+   "waist": 0.4309
+  },
+  {
+   "name": "close",
+   "left": [
+    -0.8123,
+    0.4041,
+    -0.4072,
+    1.0601,
+    1.1417,
+    -0.6561,
+    -0.1369
+   ],
+   "right": [
+    -0.4813,
+    -0.4517,
+    0.4309,
+    0.348,
+    -0.9713,
+    -0.0235,
+    0.5579
+   ],
+   "grip_left": 0.5,
+   "grip_right": 0.5,
+   "T": 1.5,
+   "settle": 1.5,
+   "kind": "contact",
+   "held": true,
+   "note": "close (0.50): contact stops the jaws",
+   "waist": 0.4309
+  },
+  {
+   "name": "lift3",
+   "left": [
+    -0.7615,
+    0.4509,
+    -0.3356,
+    0.8472,
+    1.0556,
+    -0.6448,
+    -0.3363
+   ],
+   "right": [
+    -0.4861,
+    -0.4775,
+    0.3884,
+    0.2322,
+    -0.9577,
+    -0.0013,
+    0.6759
+   ],
+   "grip_left": 0.5,
+   "grip_right": 0.5,
+   "T": 2.9,
+   "settle": 2.0,
+   "kind": "lift_low",
+   "held": true,
+   "note": "plate 3 cm up; hold, check the grip",
+   "waist": 0.4309
+  },
+  {
+   "name": "lower",
+   "left": [
+    -0.8123,
+    0.4041,
+    -0.4072,
+    1.0601,
+    1.1417,
+    -0.6561,
+    -0.1369
+   ],
+   "right": [
+    -0.4813,
+    -0.4517,
+    0.4309,
+    0.348,
+    -0.9713,
+    -0.0235,
+    0.5579
+   ],
+   "grip_left": 0.5,
+   "grip_right": 0.5,
+   "T": 5.7,
+   "settle": 1.0,
+   "kind": "touch",
+   "held": true,
+   "note": "back: set the plate down",
+   "waist": 0.4309
+  },
+  {
+   "name": "open",
+   "left": [
+    -0.8123,
+    0.4041,
+    -0.4072,
+    1.0601,
+    1.1417,
+    -0.6561,
+    -0.1369
+   ],
+   "right": [
+    -0.4813,
+    -0.4517,
+    0.4309,
+    0.348,
+    -0.9713,
+    -0.0235,
+    0.5579
+   ],
+   "grip_left": 2.037,
+   "grip_right": 2.037,
+   "T": 1.5,
+   "settle": 1.0,
+   "kind": "contact",
+   "held": false,
+   "note": "open to the pinch gap",
+   "waist": 0.4309
+  },
+  {
+   "name": "retreat",
+   "left": [
+    -0.6023,
+    0.5337,
+    -0.2991,
+    0.6602,
+    1.0153,
+    -0.6581,
+    -0.3659
+   ],
+   "right": [
+    -0.3407,
+    -0.5566,
+    0.38,
+    0.056,
+    -0.9332,
+    0.0282,
+    0.6748
+   ],
+   "grip_left": 2.037,
+   "grip_right": 2.037,
+   "T": 5.0,
+   "settle": 0.0,
+   "kind": "near",
+   "held": false,
+   "note": "back out along the approach",
+   "waist": 0.4309
+  },
+  {
+   "name": "up",
+   "left": [
+    -0.5962,
+    0.5805,
+    -0.2197,
+    0.4583,
+    0.8678,
+    -0.6229,
+    -0.6169
+   ],
+   "right": [
+    -0.3802,
+    -0.5827,
+    0.3006,
+    -0.0877,
+    -0.9026,
+    0.0593,
+    0.8651
+   ],
+   "grip_left": 2.037,
+   "grip_right": 2.037,
+   "T": 1.6,
+   "settle": 0.0,
+   "kind": "above",
+   "held": false,
+   "note": "",
+   "waist": 0.4309
+  },
+  {
+   "name": "ready_end",
+   "left": [
+    0.038,
+    0.735,
+    -0.028,
+    -0.108,
+    -0.053,
+    -0.287,
+    -0.173
+   ],
+   "right": [
+    0.038,
+    -0.735,
+    0.028,
+    -0.108,
+    0.053,
+    -0.287,
+    0.173
+   ],
+   "grip_left": 0.5,
+   "grip_right": 0.5,
+   "T": 5.2,
+   "settle": 0.0,
+   "kind": "pre",
+   "held": false,
+   "note": "ready (taught family)",
+   "waist": 0.4309
+  }
+ ],
+ "plan_s": 39.6,
+ "sequence": [
+  "lift to lift.height (arms at ready)",
+  "drive +0.000 m straight",
+  "waist yaw +0.431 rad (arms at ready)",
+  "waypoints in order (each carries waist)"
+ ]
+}

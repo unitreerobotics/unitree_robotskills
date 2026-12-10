@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License">
     <img src="https://img.shields.io/badge/Robots-R1--D%20%7C%20R1--7a%20%7C%20G1--D%20%7C%20...-black" alt="Robots">
     <img src="https://img.shields.io/badge/Models-DeepSeek%20%7C%20Qwen%20%7C%20Claude%20%7C%20GPT%20%7C%20...-6A5ACD" alt="Models">
-    <img src="https://img.shields.io/badge/Skills-9-2E8B57" alt="Skills">
+    <img src="https://img.shields.io/badge/Skills-10-2E8B57" alt="Skills">
   </p>
 </div>
 
@@ -24,7 +24,7 @@
 3. **Several robots**: supports [R1-D](https://www.unitree.com/R1-D), [R1-7a](https://www.unitree.com/R1-7a), [G1-D](https://www.unitree.com/G1-D) and more; click a model to open its product page.
 4. **Several models**: supports DeepSeek, Qwen, Claude, GPT and other model families.
 5. **Several agent harnesses**: supports DeepSeek-Harness, Claude Code, Codex and other agent harnesses.
-6. **Many tasks, with room for more**: 9 skills across 7 kinds of task, with more to come, for hands-on trials, embodied AI research and real-world validation.
+6. **Many tasks, with room for more**: 10 skills across 8 kinds of task, with more to come, for hands-on trials, embodied AI research and real-world validation.
 
 <p align="center">
   <img src="assets/architecture.png" alt="RobotSkills architecture: agent harnesses and models on top, the Unitree RobotSkills library in the middle, and the R1-D, R1-7a and G1-D robots below" width="100%">
@@ -82,7 +82,11 @@
       <a href="assets/demo_chess.mp4"><img src="assets/preview_chess.webp" alt="Chinese chess on G1-D" width="100%"></a>
       <p><b>Chinese chess</b><br>G1-D (GPT6-Astra)</p>
     </td>
-    <td align="center" colspan="4" width="66%">
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_plates_r1d.mp4"><img src="assets/preview_plates_r1d.webp" alt="Plates to counter on R1-D" width="100%"></a>
+      <p><b>Plates to counter</b><br>R1-D (Fable5.2)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
       <p><b>More coming soon…</b></p>
     </td>
   </tr>
@@ -100,6 +104,7 @@ Click a preview to watch the full video. The demos are sped up, and part of the 
   <tr><td>Painting</td><td><a href="skills/r1d-draw/README.md">r1d-draw</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Chinese chess</td><td><a href="skills/r1d-chess/README.md">r1d-chess</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Sandwich making</td><td><a href="skills/r1d-sandwich/README.md">r1d-sandwich</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Plates to counter</td><td><a href="skills/r1d-plates-to-counter/README.md">r1d-plates-to-counter</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Marker sorting</td><td><a href="skills/r17a-marker-sort/README.md">r17a-marker-sort</a></td><td>R1-7a</td><td>DeepSeek 4.1 Flash<br>Claude Fable 5.2<br>GPT-6.1 Terra</td></tr>
   <tr><td>Bathroom counter tidy</td><td><a href="skills/r17a-bathroom-tidy/README.md">r17a-bathroom-tidy</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Painting</td><td><a href="skills/g1d-draw/README.md">g1d-draw</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
@@ -138,6 +143,7 @@ unitree_robotskills/
     ├── r1d-draw/             # painting on R1-D: plans strokes from a reference image, measures the paper, then paints
     ├── r1d-chess/            # Chinese chess on R1-D: reads the board, picks a move with an engine, moves pieces with both arms
     ├── r1d-sandwich/         # sandwich making on R1-D: locates the ingredients from images and makes a sandwich with both arms
+    ├── r1d-plates-to-counter/ # plates to counter on R1-D: picks three plates off a dining table with a two-handed side pinch and lays them flat on the counter behind
     ├── r17a-marker-sort/     # marker sorting on R1-7a: puts scattered markers back into the box in colour-number order
     ├── r17a-bathroom-tidy/   # bathroom counter tidy on R1-7a: with the wrist camera only, puts brushes into cups and stands bottles upright
     ├── g1d-draw/             # painting on G1-D: plans strokes from a reference image, measures the paper, then paints

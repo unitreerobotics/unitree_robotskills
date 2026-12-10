@@ -1,0 +1,25 @@
+{
+ "_comment": "Robot-specific numbers of R1_01172 as used on 2026-11-14. Copy to robot.json and edit for another robot: robot.json overrides this file key by key. Changing a value makes an unvalidated configuration; re-measure, do not guess.",
+ "odom_k_real": {"value": 1.00, "comment": "true metres per controller-odometry metre, used by guard (rear-space bookkeeping) and start/back prints. MEASURED 2026-11-14: 0.96 / 1.03 / 0.99 (was 1.25 on 2026-11-12). Changes between days and floors: re-check with a 10 cm leg. Was guard.py K_REAL"},
+ "odom_k_odo": {"value": 1.00, "comment": "same quantity, used by guard.Safe.drive and the dead-reckoned desk model (commanded = true / K). 2026-11-14: 1.00 (1.54 on day 1, 2026-11-11). Was guard.py K_ODO"},
+ "odom_k_true": {"value": 1.00, "comment": "same quantity as seen by the stage chain (true displacement = K x odometry). MEASURED 2026-11-14: 0.99. Was run2.py K_TRUE"},
+ "wrist_pitch_limit": {"value": 0.72, "comment": "IK bound for both wrist pitch joints, rad. MEASURED on R1_01172 2026-11-11: mechanical limit ~+-0.79 (the URDFs say 0.52 / 1.61). Was nik.py WP_LIM"},
+ "grip_closed": {"value": 0.5, "comment": "Dex1 gripper reading when fully closed on nothing (robot units). Used by the empty-grasp check and the held check. Was the literal 0.5 in sidepick.py go / run2.py grasp"},
+ "grip_empty_tol": {"value": 0.08, "comment": "a close that stalls within this of grip_closed = empty. Closed on nothing reads 0.50-0.52, real holds 0.62-0.71 (0.12 rejected a true 0.62 hold on 2026-11-12). Was sidepick.py GRIP_EMPTY"},
+ "grip_close_cmd": {"value": 0.54, "comment": "jaw command while closing on the rim (plan: 0.50 = fully closed; rubber plates came back deformed, operator 2026-11-14). Was sidepick.py CLOSE_CMD"},
+ "grip_hold_open": {"value": 0.02, "comment": "hold command = stalled reading + this (slightly more open than the stall). 0.06 bent a plate (2026-11-13); 0.04 / 0.02 still deformed the rubber rim a little (2026-11-14). Was sidepick.py HOLD_OPEN"},
+ "grip_open_abort": {"value": 2.04, "comment": "jaw opening for abort, robot units (plan open_robot 2.037). Was the literal 2.04 in sidepick.py abort"},
+ "grip_open_place": {"value": 1.817, "comment": "jaw opening to release the plate on the counter. Was kitchen.py GRIP_OPEN"},
+ "grip_rest": {"value": 0.5, "comment": "jaw command with the arms back at INIT after a placement. Was kitchen.py GRIP_REST"},
+ "start_nudge": {"value": {
+   "nudge": {"left": [0.005, -0.008, 0.030], "right": [0.005, -0.015, 0.037]},
+   "hold_grip": {"left": 0.651, "right": 0.604},
+   "src": "z 30 / 37 mm: what held on 2026-11-14 (blue, pink)"},
+  "comment": "per-hand start offsets (m, torso frame) the dock loads when skill.json has no entry for the colour (always, after `r1.sh start` sets skill.json aside). Only x and z are used; y is replaced by +-0.035 (start WIDE). Right z 37 mm: at 30 the right upper finger pushed the rim (blue, 2026-11-14). Was run2.py SKILL0"},
+ "controller_reference": {"value": {
+   "lowcmd_arm_slots": "15..28 (left 15..21, right 22..28)",
+   "gripper_slots": "31 (left), 33 (right)",
+   "gripper_speed_cap": "4.0 reading/s on 2026-11-14 (VMAX in controller/r1ctl_ff.py; changed to 1000 = no cap on 2026-11-20, after this skill's run)",
+   "transport": "rt/lowcmd (upper body), rt/cmd_vel (base + lift); arm_sdk has no effect on this robot"},
+  "comment": "INFORMATIONAL ONLY - not read by any code. The controller is standalone and keeps its own constants (controller/r1ctl_ff.py)."}
+}

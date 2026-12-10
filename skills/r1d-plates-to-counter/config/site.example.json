@@ -1,0 +1,22 @@
+{
+ "_comment": "Site-specific numbers of the 2026-11-14 run (test kitchen, R1_01172). Copy to site.json and edit for a new site: site.json overrides this file key by key. Every value is the default the validated code used; changing one is a NEW, unvalidated configuration.",
+ "pick_table_h": {"value": 0.755, "comment": "pick (dining) table top above the floor, m. Operator tape 2026-11-12. Was run2.py PICK_H, kitchen.py PICK_H, d4step.py DESK_H, sidepick.py DESK_H (env R1_DESK_H still overrides it there)"},
+ "counter_h": {"value": 0.855, "comment": "kitchen counter top above the floor, m. Operator tape 2026-11-12. Was run2.py COUNTER_H, kitchen.py COUNTER_H"},
+ "table_gap": {"value": 1.60, "comment": "pick-table front edge -> counter front edge (the aisle the robot turns in), m. Operator tape 2026-11-12. Was run2.py GAP, kitchen.py TABLE_GAP, the literal 1.60 in d4step.py engage"},
+ "pick_edge_tape": {"value": 0.567, "comment": "pick edge ahead of the BASE CENTRE, m (tape 2026-11-12); kitchen.py uses it only when desk.json is missing. Was kitchen.py PICK_EDGE_TAPE"},
+ "rim_to_edge": {"value": 0.08, "comment": "plate near rim -> table front edge as the operator lays the plates, m; the dock's edge estimate when perception has no edge. Was run2.py RIM2EDGE (2026-11-14)"},
+ "rim_to_edge_engage": {"value": 0.07, "comment": "same quantity as used by start / back (edge from the plates), m. Was the default r2e of d4step.py plate_edge (2026-11-14)"},
+ "aisle_side": {"value": 1.0, "comment": "+1 = the free aisle is on the robot's LEFT when it faces the pick table (every turn sweeps the front through it). Operator 2026-11-14. Was run2.py AISLE"},
+ "travel_lift": {"value": 530.0, "comment": "lift reading for driving near the pick table with the arms at INIT (hands ~10 cm over a 0.755 m table). Was run2.py TRAVEL_H and the default of d4step.py init (r1.sh passes 530 explicitly)"},
+ "counter_spot": {"value": [0.15, 0.0], "comment": "where the plate goes on the counter: (depth behind the counter front edge, y facing the counter, left +), m. Was the fixed argument --spot 0.15,0.0 that run2.py grasp passes to kitchen.py plan (2026-11-14)"},
+ "plates": {"value": {
+   "pink":   {"R": 0.100,  "rim": 0.0275, "base_r": 0.090},
+   "purple": {"R": 0.0975, "rim": 0.025,  "base_r": 0.080},
+   "blue":   {"R": 0.100,  "rim": 0.0275, "base_r": 0.090}},
+  "comment": "plate rim radius R, rim height, foot-ring radius, m; operator-measured 2026-11-10. Was sidepick.py R_SPEC / RIM / BASE_R. (perception/see.py keeps its own copy PLATES, same numbers)"},
+ "basket_rim_h": {"value": 0.15, "comment": "[NOT USED in the validated chain: basket target] basket rim above the counter, m, unknown. Was kitchen.py RIM_H"},
+ "basket_depth": {"value": 0.12, "comment": "[NOT USED in the validated chain] basket rim -> inside floor, m [VERIFY]. Was kitchen.py BASKET_DEPTH"},
+ "basket_inner": {"value": [0.18, 0.38], "comment": "[NOT USED in the validated chain] basket inside (along robot x, along y), m [VERIFY]. Was kitchen.py BASKET_IN"},
+ "sink_spot": {"value": [0.28, 0.0], "comment": "[NOT USED in the validated chain] basket in the sink: (depth behind the counter edge, y facing the counter), m [VERIFY]. Was kitchen.py SINK"},
+ "counter_spot_default": {"value": [0.15, 0.30], "comment": "kitchen.py's own default --spot (always overridden by counter_spot in the validated chain). Was kitchen.py SPOT"}
+}

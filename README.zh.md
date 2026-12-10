@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License">
     <img src="https://img.shields.io/badge/Robots-R1--D%20%7C%20R1--7a%20%7C%20G1--D%20%7C%20...-black" alt="Robots">
     <img src="https://img.shields.io/badge/Models-DeepSeek%20%7C%20Qwen%20%7C%20Claude%20%7C%20GPT%20%7C%20...-6A5ACD" alt="Models">
-    <img src="https://img.shields.io/badge/Skills-9-2E8B57" alt="Skills">
+    <img src="https://img.shields.io/badge/Skills-10-2E8B57" alt="Skills">
   </p>
 </div>
 
@@ -24,7 +24,7 @@
 3. **多款机器人**：支持 [R1-D](https://www.unitree.com/cn/R1-D)、[R1-7a](https://www.unitree.com/cn/R1-7a)、[G1-D](https://www.unitree.com/cn/G1-D) 等，点击型号可查看产品介绍。
 4. **多种模型**：支持 DeepSeek、Qwen、Claude、GPT 等系列模型。
 5. **多种 Agent 框架**：支持 DeepSeek-Harness、Claude Code、Codex 等 Agent 框架。
-6. **多种任务，持续扩展**：现有 9 个技能、7 类任务，并会持续增加；可用于上手体验、具身智能研究和落地验证。
+6. **多种任务，持续扩展**：现有 10 个技能、8 类任务，并会持续增加；可用于上手体验、具身智能研究和落地验证。
 
 <p align="center">
   <img src="assets/architecture.zh.png" alt="RobotSkills 架构图：上层是 Agent 框架与模型，中间是 Unitree RobotSkills 技能库，下层是 R1-D、R1-7a 与 G1-D 机器人" width="100%">
@@ -82,7 +82,11 @@
       <a href="assets/demo_chess.mp4"><img src="assets/preview_chess.webp" alt="G1-D 中国象棋" width="100%"></a>
       <p><b>中国象棋</b><br>G1-D（GPT6-Astra）</p>
     </td>
-    <td align="center" colspan="4" width="66%">
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_plates_r1d.mp4"><img src="assets/preview_plates_r1d.webp" alt="R1-D 收盘子" width="100%"></a>
+      <p><b>收盘子</b><br>R1-D（Fable5.2）</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
       <p><b>持续更新中…</b></p>
     </td>
   </tr>
@@ -100,6 +104,7 @@
   <tr><td>绘画</td><td><a href="skills/r1d-draw/README.zh.md">r1d-draw</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>中国象棋</td><td><a href="skills/r1d-chess/README.zh.md">r1d-chess</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>三明治制作</td><td><a href="skills/r1d-sandwich/README.zh.md">r1d-sandwich</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>收盘子</td><td><a href="skills/r1d-plates-to-counter/README.zh.md">r1d-plates-to-counter</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>马克笔整理</td><td><a href="skills/r17a-marker-sort/README.zh.md">r17a-marker-sort</a></td><td>R1-7a</td><td>DeepSeek 4.1 Flash<br>Claude Fable 5.2<br>GPT-6.1 Terra</td></tr>
   <tr><td>洗漱台整理</td><td><a href="skills/r17a-bathroom-tidy/README.zh.md">r17a-bathroom-tidy</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td>绘画</td><td><a href="skills/g1d-draw/README.zh.md">g1d-draw</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
@@ -138,6 +143,7 @@ unitree_robotskills/
     ├── r1d-draw/             # R1-D 绘画：按参考图规划笔画、测量纸面，再执行作画
     ├── r1d-chess/            # R1-D 中国象棋：看图识别棋局、引擎选着，双臂抓放走子
     ├── r1d-sandwich/         # R1-D 三明治制作：看图定位食材，双臂完成一份三明治
+    ├── r1d-plates-to-counter/ # R1-D 收盘子：双手从两侧夹起餐桌上的三只盘子，转身 180° 平放到身后台面
     ├── r17a-marker-sort/     # R1-7a 马克笔整理：把散落的马克笔按颜色编号插回笔盒
     ├── r17a-bathroom-tidy/   # R1-7a 洗漱台整理：仅凭腕部相机把牙具放回杯中、瓶子立回原位
     ├── g1d-draw/             # G1-D 绘画：按参考图规划笔画、测量纸面，再执行作画

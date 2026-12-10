@@ -1,0 +1,20 @@
+# Ruff settings for this skill. They replace the repository's [tool.ruff] for every file below this directory.
+#
+# src/r1d_plates/ is the code that ran on the real robot on 2026-11-14, moved into one package with minimal edits
+# (see docs/script_inventory.md). It keeps its original formatting so it can still be compared line by line with
+# that code; this is the same reason the repository's pyproject.toml excludes g1d_chess. So `ruff format` skips
+# this skill, and lint only enforces pyflakes (F: undefined or shadowed names, unused imports and variables).
+# The remaining ignores are leftovers in the original robot code and are kept as they were.
+
+[lint]
+select = ["F"]
+
+[lint.per-file-ignores]
+"src/r1d_plates/guard.py" = ["F841"]
+"src/r1d_plates/perception/see.py" = ["F841"]
+"src/r1d_plates/planning/grasp_plan.py" = ["F841"]
+"src/r1d_plates/planning/lip_nik.py" = ["F401"]
+"src/r1d_plates/planning/side_pick.py" = ["F401"]
+
+[format]
+exclude = ["*"]
