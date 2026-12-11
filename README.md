@@ -20,7 +20,7 @@
 ## 1. Highlights
 
 1. **Ready to use**: a skill consists of a `SKILL.md` and its code tools. Connect it to an agent and it runs.
-2. **Tested on real robots**: see each skill’s hardware validation status in the [skill list](#skills) and watch the [video demos](#demo) below.
+2. **Tested on real robots**: see the [video demos](#demo) and the validation note below the [skill list](#skills).
 3. **Several robots**: supports [R1-D](https://www.unitree.com/R1-D), [R1-7a](https://www.unitree.com/R1-7a), [G1-D](https://www.unitree.com/G1-D) and more; click a model to open its product page.
 4. **Several models**: supports DeepSeek, Qwen, Claude, GPT and other model families.
 5. **Several agent harnesses**: supports DeepSeek-Harness, Claude Code, Codex and other agent harnesses.
@@ -87,14 +87,11 @@
       <p><b>Shirt folding</b><br>G1-D (Gemini4-Neon)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <p><b>More coming soon…</b></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2" width="33%">
       <a href="assets/demo_open_curtain_r17a.mp4"><img src="assets/preview_open_curtain_r17a.webp" alt="Open the curtain" width="100%"></a>
       <p><b>Open the curtain</b><br>R1-7a (Recorded task demo)</p>
     </td>
+  </tr>
+  <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_put_empty_bottle_in_bin_r17a.mp4"><img src="assets/preview_put_empty_bottle_in_bin_r17a.webp" alt="Put an empty bottle in the bin" width="100%"></a>
       <p><b>Put an empty bottle in the bin</b><br>R1-7a (Recorded task demo)</p>
@@ -103,12 +100,12 @@
       <a href="assets/demo_put_laundry_in_hamper_r17a.mp4"><img src="assets/preview_put_laundry_in_hamper_r17a.webp" alt="Put laundry in the hamper" width="100%"></a>
       <p><b>Put laundry in the hamper</b><br>R1-7a (Recorded task demo)</p>
     </td>
-  </tr>
-  <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_put_shoes_on_rack_r17a.mp4"><img src="assets/preview_put_shoes_on_rack_r17a.webp" alt="Put shoes on the rack" width="100%"></a>
       <p><b>Put shoes on the rack</b><br>R1-7a (Recorded task demo)</p>
     </td>
+  </tr>
+  <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_straighten_pillow_r17a.mp4"><img src="assets/preview_straighten_pillow_r17a.webp" alt="Straighten the pillow" width="100%"></a>
       <p><b>Straighten the pillow</b><br>R1-7a (Recorded task demo)</p>
@@ -116,6 +113,9 @@
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_tidy_quilt_r17a.mp4"><img src="assets/preview_tidy_quilt_r17a.webp" alt="Tidy the quilt" width="100%"></a>
       <p><b>Tidy the quilt</b><br>R1-7a (Recorded task demo)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <p><b>More coming soon…</b></p>
     </td>
   </tr>
 </table>
@@ -127,7 +127,7 @@ Click a preview to watch the full video. The demos are sped up, and part of the 
 ## 3. Skills
 
 <table>
-  <tr><th>Task</th><th>Skill</th><th>Robot</th><th>Tested on real robots</th></tr>
+  <tr><th>Task</th><th>Skill</th><th>Robot</th><th>Model</th></tr>
   <tr><td>Navigation</td><td><a href="skills/g1d-r1d-navigation/README.md">g1d-r1d-navigation</a></td><td>R1-D / G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>Painting</td><td><a href="skills/r1d-draw/README.md">r1d-draw</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Chinese chess</td><td><a href="skills/r1d-chess/README.md">r1d-chess</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
@@ -138,14 +138,16 @@ Click a preview to watch the full video. The demos are sped up, and part of the 
   <tr><td>Chinese chess</td><td><a href="skills/g1d-chess/README.md">g1d-chess</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>Gomoku</td><td><a href="skills/g1d-gomoku/README.md">g1d-gomoku</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>Shirt folding</td><td><a href="skills/g1d-fold-cloth/README.md">g1d-fold-cloth</a></td><td>G1-D</td><td>Gemini4-Neon</td></tr>
-  <tr><td>Open the curtain</td><td><a href="skills/r17a-open-curtain/README.md">r17a-open-curtain</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
-  <tr><td>Put an empty bottle in the bin</td><td><a href="skills/r17a-put-empty-bottle-in-bin/README.md">r17a-put-empty-bottle-in-bin</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
-  <tr><td>Put laundry in the hamper</td><td><a href="skills/r17a-put-laundry-in-hamper/README.md">r17a-put-laundry-in-hamper</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
-  <tr><td>Put shoes on the rack</td><td><a href="skills/r17a-put-shoes-on-rack/README.md">r17a-put-shoes-on-rack</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
-  <tr><td>Straighten the pillow</td><td><a href="skills/r17a-straighten-pillow/README.md">r17a-straighten-pillow</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
-  <tr><td>Tidy the quilt</td><td><a href="skills/r17a-tidy-quilt/README.md">r17a-tidy-quilt</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
+  <tr><td>Open the curtain</td><td><a href="skills/r17a-open-curtain/README.md">r17a-open-curtain</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Put an empty bottle in the bin</td><td><a href="skills/r17a-put-empty-bottle-in-bin/README.md">r17a-put-empty-bottle-in-bin</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Put laundry in the hamper</td><td><a href="skills/r17a-put-laundry-in-hamper/README.md">r17a-put-laundry-in-hamper</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Put shoes on the rack</td><td><a href="skills/r17a-put-shoes-on-rack/README.md">r17a-put-shoes-on-rack</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Straighten the pillow</td><td><a href="skills/r17a-straighten-pillow/README.md">r17a-straighten-pillow</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Tidy the quilt</td><td><a href="skills/r17a-tidy-quilt/README.md">r17a-tidy-quilt</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td colspan="4" align="center">More coming soon…</td></tr>
 </table>
+
+End-to-end hardware validation of the six R1-7a household skills is pending.
 
 ## 4. Quick Start
 

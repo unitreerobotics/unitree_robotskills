@@ -20,7 +20,7 @@
 ## 1. 核心特点
 
 1. **开箱即用**：技能由 `SKILL.md` 与相关代码工具构成，接入 Agent 就能执行。
-2. **真机实测**：各技能的真机验证状态见[技能列表](#skills)，另可查看[视频演示](#demo)。
+2. **真机实测**：查看[视频演示](#demo)及[技能列表](#skills)下方的验证说明。
 3. **多款机器人**：支持 [R1-D](https://www.unitree.com/cn/R1-D)、[R1-7a](https://www.unitree.com/cn/R1-7a)、[G1-D](https://www.unitree.com/cn/G1-D) 等，点击型号可查看产品介绍。
 4. **多种模型**：支持 DeepSeek、Qwen、Claude、GPT 等系列模型。
 5. **多种 Agent 框架**：支持 DeepSeek-Harness、Claude Code、Codex 等 Agent 框架。
@@ -87,14 +87,11 @@
       <p><b>叠衣</b><br>G1-D（Gemini4-Neon）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <p><b>持续更新中…</b></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2" width="33%">
       <a href="assets/demo_open_curtain_r17a.mp4"><img src="assets/preview_open_curtain_r17a.webp" alt="打开窗帘" width="100%"></a>
       <p><b>打开窗帘</b><br>R1-7a (任务演示录像)</p>
     </td>
+  </tr>
+  <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_put_empty_bottle_in_bin_r17a.mp4"><img src="assets/preview_put_empty_bottle_in_bin_r17a.webp" alt="空瓶入桶" width="100%"></a>
       <p><b>空瓶入桶</b><br>R1-7a (任务演示录像)</p>
@@ -103,12 +100,12 @@
       <a href="assets/demo_put_laundry_in_hamper_r17a.mp4"><img src="assets/preview_put_laundry_in_hamper_r17a.webp" alt="衣服入篓" width="100%"></a>
       <p><b>衣服入篓</b><br>R1-7a (任务演示录像)</p>
     </td>
-  </tr>
-  <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_put_shoes_on_rack_r17a.mp4"><img src="assets/preview_put_shoes_on_rack_r17a.webp" alt="鞋子上架" width="100%"></a>
       <p><b>鞋子上架</b><br>R1-7a (任务演示录像)</p>
     </td>
+  </tr>
+  <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_straighten_pillow_r17a.mp4"><img src="assets/preview_straighten_pillow_r17a.webp" alt="摆正枕头" width="100%"></a>
       <p><b>摆正枕头</b><br>R1-7a (任务演示录像)</p>
@@ -116,6 +113,9 @@
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_tidy_quilt_r17a.mp4"><img src="assets/preview_tidy_quilt_r17a.webp" alt="整理被子" width="100%"></a>
       <p><b>整理被子</b><br>R1-7a (任务演示录像)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <p><b>持续更新中…</b></p>
     </td>
   </tr>
 </table>
@@ -127,7 +127,7 @@
 ## 3. 技能列表
 
 <table>
-  <tr><th>任务</th><th>技能</th><th>机器人</th><th>真机实测</th></tr>
+  <tr><th>任务</th><th>技能</th><th>机器人</th><th>模型</th></tr>
   <tr><td>自主导航</td><td><a href="skills/g1d-r1d-navigation/README.zh.md">g1d-r1d-navigation</a></td><td>R1-D / G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>绘画</td><td><a href="skills/r1d-draw/README.zh.md">r1d-draw</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>中国象棋</td><td><a href="skills/r1d-chess/README.zh.md">r1d-chess</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
@@ -138,14 +138,16 @@
   <tr><td>中国象棋</td><td><a href="skills/g1d-chess/README.zh.md">g1d-chess</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>五子棋</td><td><a href="skills/g1d-gomoku/README.zh.md">g1d-gomoku</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>叠衣</td><td><a href="skills/g1d-fold-cloth/README.zh.md">g1d-fold-cloth</a></td><td>G1-D</td><td>Gemini4-Neon</td></tr>
-  <tr><td>打开窗帘</td><td><a href="skills/r17a-open-curtain/README.zh.md">r17a-open-curtain</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
-  <tr><td>空瓶入桶</td><td><a href="skills/r17a-put-empty-bottle-in-bin/README.zh.md">r17a-put-empty-bottle-in-bin</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
-  <tr><td>衣服入篓</td><td><a href="skills/r17a-put-laundry-in-hamper/README.zh.md">r17a-put-laundry-in-hamper</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
-  <tr><td>鞋子上架</td><td><a href="skills/r17a-put-shoes-on-rack/README.zh.md">r17a-put-shoes-on-rack</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
-  <tr><td>摆正枕头</td><td><a href="skills/r17a-straighten-pillow/README.zh.md">r17a-straighten-pillow</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
-  <tr><td>整理被子</td><td><a href="skills/r17a-tidy-quilt/README.zh.md">r17a-tidy-quilt</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
+  <tr><td>打开窗帘</td><td><a href="skills/r17a-open-curtain/README.zh.md">r17a-open-curtain</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>空瓶入桶</td><td><a href="skills/r17a-put-empty-bottle-in-bin/README.zh.md">r17a-put-empty-bottle-in-bin</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>衣服入篓</td><td><a href="skills/r17a-put-laundry-in-hamper/README.zh.md">r17a-put-laundry-in-hamper</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>鞋子上架</td><td><a href="skills/r17a-put-shoes-on-rack/README.zh.md">r17a-put-shoes-on-rack</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>摆正枕头</td><td><a href="skills/r17a-straighten-pillow/README.zh.md">r17a-straighten-pillow</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>整理被子</td><td><a href="skills/r17a-tidy-quilt/README.zh.md">r17a-tidy-quilt</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td colspan="4" align="center">持续更新中…</td></tr>
 </table>
+
+六项 R1-7a 家务技能的端到端真机验证尚未完成。
 
 ## 4. 快速上手
 
