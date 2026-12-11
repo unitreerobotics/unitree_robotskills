@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License">
     <img src="https://img.shields.io/badge/Robots-R1--D%20%7C%20R1--7a%20%7C%20G1--D%20%7C%20...-black" alt="Robots">
     <img src="https://img.shields.io/badge/Models-DeepSeek%20%7C%20Qwen%20%7C%20Claude%20%7C%20GPT%20%7C%20...-6A5ACD" alt="Models">
-    <img src="https://img.shields.io/badge/Skills-10-2E8B57" alt="Skills">
+    <img src="https://img.shields.io/badge/Skills-16-2E8B57" alt="Skills">
   </p>
 </div>
 
@@ -20,11 +20,11 @@
 ## 1. 核心特点
 
 1. **开箱即用**：技能由 `SKILL.md` 与相关代码工具构成，接入 Agent 就能执行。
-2. **真机实测**：每个技能都在宇树真机上跑通，见下方的[视频演示](#demo)。
+2. **真机实测**：各技能的真机验证状态见[技能列表](#skills)，另可查看[视频演示](#demo)。
 3. **多款机器人**：支持 [R1-D](https://www.unitree.com/cn/R1-D)、[R1-7a](https://www.unitree.com/cn/R1-7a)、[G1-D](https://www.unitree.com/cn/G1-D) 等，点击型号可查看产品介绍。
 4. **多种模型**：支持 DeepSeek、Qwen、Claude、GPT 等系列模型。
 5. **多种 Agent 框架**：支持 DeepSeek-Harness、Claude Code、Codex 等 Agent 框架。
-6. **多种任务，持续扩展**：现有 10 个技能、8 类任务，并会持续增加；可用于上手体验、具身智能研究和落地验证。
+6. **多种任务，持续扩展**：现有 16 个技能、14 类任务，并会持续增加；可用于上手体验、具身智能研究和落地验证。
 
 <p align="center">
   <img src="assets/architecture.zh.png" alt="RobotSkills 架构图：上层是 Agent 框架与模型，中间是 Unitree RobotSkills 技能库，下层是 R1-D、R1-7a 与 G1-D 机器人" width="100%">
@@ -90,6 +90,34 @@
       <p><b>持续更新中…</b></p>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_open_curtain_r17a.mp4"><img src="assets/preview_open_curtain_r17a.webp" alt="打开窗帘" width="100%"></a>
+      <p><b>打开窗帘</b><br>R1-7a (任务演示录像)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_put_empty_bottle_in_bin_r17a.mp4"><img src="assets/preview_put_empty_bottle_in_bin_r17a.webp" alt="空瓶入桶" width="100%"></a>
+      <p><b>空瓶入桶</b><br>R1-7a (任务演示录像)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_put_laundry_in_hamper_r17a.mp4"><img src="assets/preview_put_laundry_in_hamper_r17a.webp" alt="衣服入篓" width="100%"></a>
+      <p><b>衣服入篓</b><br>R1-7a (任务演示录像)</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_put_shoes_on_rack_r17a.mp4"><img src="assets/preview_put_shoes_on_rack_r17a.webp" alt="鞋子上架" width="100%"></a>
+      <p><b>鞋子上架</b><br>R1-7a (任务演示录像)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_straighten_pillow_r17a.mp4"><img src="assets/preview_straighten_pillow_r17a.webp" alt="摆正枕头" width="100%"></a>
+      <p><b>摆正枕头</b><br>R1-7a (任务演示录像)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_tidy_quilt_r17a.mp4"><img src="assets/preview_tidy_quilt_r17a.webp" alt="整理被子" width="100%"></a>
+      <p><b>整理被子</b><br>R1-7a (任务演示录像)</p>
+    </td>
+  </tr>
 </table>
 
 点击预览图查看完整视频。演示视频有加速，并剪去了部分模型思考和网络请求的等待时间。
@@ -110,6 +138,12 @@
   <tr><td>中国象棋</td><td><a href="skills/g1d-chess/README.zh.md">g1d-chess</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>五子棋</td><td><a href="skills/g1d-gomoku/README.zh.md">g1d-gomoku</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>叠衣</td><td><a href="skills/g1d-fold-cloth/README.zh.md">g1d-fold-cloth</a></td><td>G1-D</td><td>Gemini4-Neon</td></tr>
+  <tr><td>打开窗帘</td><td><a href="skills/r17a-open-curtain/README.zh.md">r17a-open-curtain</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
+  <tr><td>空瓶入桶</td><td><a href="skills/r17a-put-empty-bottle-in-bin/README.zh.md">r17a-put-empty-bottle-in-bin</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
+  <tr><td>衣服入篓</td><td><a href="skills/r17a-put-laundry-in-hamper/README.zh.md">r17a-put-laundry-in-hamper</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
+  <tr><td>鞋子上架</td><td><a href="skills/r17a-put-shoes-on-rack/README.zh.md">r17a-put-shoes-on-rack</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
+  <tr><td>摆正枕头</td><td><a href="skills/r17a-straighten-pillow/README.zh.md">r17a-straighten-pillow</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
+  <tr><td>整理被子</td><td><a href="skills/r17a-tidy-quilt/README.zh.md">r17a-tidy-quilt</a></td><td>R1-7a</td><td>待端到端真机验证</td></tr>
   <tr><td colspan="4" align="center">持续更新中…</td></tr>
 </table>
 
@@ -149,6 +183,12 @@ unitree_robotskills/
     ├── g1d-chess/            # G1-D 中国象棋：看图识别棋局、引擎选着，左右手抓放走子
     ├── g1d-gomoku/           # G1-D 五子棋：四路相机识别棋局，自主选点并抓取落子
     ├── g1d-fold-cloth/       # G1-D 叠衣：看头腕图像，按七个阶段折叠平铺短袖上衣
+    ├── r17a-open-curtain/                # R1-7a 打开窗帘
+    ├── r17a-put-empty-bottle-in-bin/     # R1-7a 空瓶入桶
+    ├── r17a-put-laundry-in-hamper/       # R1-7a 衣服入篓
+    ├── r17a-put-shoes-on-rack/           # R1-7a 鞋子上架
+    ├── r17a-straighten-pillow/           # R1-7a 摆正枕头
+    ├── r17a-tidy-quilt/                  # R1-7a 整理被子
     ├── ...                   # 持续更新中…
     └── <机器人>-<任务>/      # 技能目录模板
         ├── SKILL.md          # 给 Agent 的操作说明
