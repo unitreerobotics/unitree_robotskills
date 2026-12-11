@@ -150,7 +150,7 @@ unitree_robotskills/
         └── ...               # 该技能自己的代码、配置与文档
 ```
 
-技能规范与约定见 [docs/skill-conventions.zh.md](docs/skill-conventions.zh.md)。
+> **说明**：本仓库包含宇树面向其机器人提供的 Robot Skills 具体实现，遵循开放的 Agent Skills 标准。有关该标准，请参阅 [agentskills.io](https://agentskills.io/)；宇树机器人技能的具体约定，见 [skill-conventions.zh.md](docs/skill-conventions.zh.md)。
 
 <a id="safety"></a>
 

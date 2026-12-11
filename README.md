@@ -150,7 +150,7 @@ unitree_robotskills/
         └── ...               # the skill's own code, configuration and docs
 ```
 
-See [docs/skill-conventions.md](docs/skill-conventions.md) for the skill requirements and conventions.
+> **Note:** This repository contains Unitree's implementation of Robot Skills for its robots, following the open Agent Skills standard. For more information about the standard, see [agentskills.io](https://agentskills.io/); for Unitree-specific conventions, see [skill-conventions.md](docs/skill-conventions.md).
 
 <a id="safety"></a>
 
