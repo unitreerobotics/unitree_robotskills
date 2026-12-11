@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License">
     <img src="https://img.shields.io/badge/Robots-R1--D%20%7C%20R1--7a%20%7C%20G1--D%20%7C%20...-black" alt="Robots">
     <img src="https://img.shields.io/badge/Models-DeepSeek%20%7C%20Qwen%20%7C%20Claude%20%7C%20GPT%20%7C%20...-6A5ACD" alt="Models">
-    <img src="https://img.shields.io/badge/Skills-10-2E8B57" alt="Skills">
+    <img src="https://img.shields.io/badge/Skills-16-2E8B57" alt="Skills">
   </p>
 </div>
 
@@ -20,11 +20,11 @@
 ## 1. Highlights
 
 1. **Ready to use**: a skill consists of a `SKILL.md` and its code tools. Connect it to an agent and it runs.
-2. **Tested on real robots**: every skill has run on real hardware; see the [video demos](#demo) below.
+2. **Tested on real robots**: see each skill’s hardware validation status in the [skill list](#skills) and watch the [video demos](#demo) below.
 3. **Several robots**: supports [R1-D](https://www.unitree.com/R1-D), [R1-7a](https://www.unitree.com/R1-7a), [G1-D](https://www.unitree.com/G1-D) and more; click a model to open its product page.
 4. **Several models**: supports DeepSeek, Qwen, Claude, GPT and other model families.
 5. **Several agent harnesses**: supports DeepSeek-Harness, Claude Code, Codex and other agent harnesses.
-6. **Many tasks, with room for more**: 10 skills across 8 kinds of task, with more to come, for hands-on trials, embodied AI research and real-world validation.
+6. **Many tasks, with room for more**: 16 skills across 14 kinds of task, with more to come, for hands-on trials, embodied AI research and real-world validation.
 
 <p align="center">
   <img src="assets/architecture.png" alt="RobotSkills architecture: agent harnesses and models on top, the Unitree RobotSkills library in the middle, and the R1-D, R1-7a and G1-D robots below" width="100%">
@@ -90,6 +90,34 @@
       <p><b>More coming soon…</b></p>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_open_curtain_r17a.mp4"><img src="assets/preview_open_curtain_r17a.webp" alt="Open the curtain" width="100%"></a>
+      <p><b>Open the curtain</b><br>R1-7a (Recorded task demo)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_put_empty_bottle_in_bin_r17a.mp4"><img src="assets/preview_put_empty_bottle_in_bin_r17a.webp" alt="Put an empty bottle in the bin" width="100%"></a>
+      <p><b>Put an empty bottle in the bin</b><br>R1-7a (Recorded task demo)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_put_laundry_in_hamper_r17a.mp4"><img src="assets/preview_put_laundry_in_hamper_r17a.webp" alt="Put laundry in the hamper" width="100%"></a>
+      <p><b>Put laundry in the hamper</b><br>R1-7a (Recorded task demo)</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_put_shoes_on_rack_r17a.mp4"><img src="assets/preview_put_shoes_on_rack_r17a.webp" alt="Put shoes on the rack" width="100%"></a>
+      <p><b>Put shoes on the rack</b><br>R1-7a (Recorded task demo)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_straighten_pillow_r17a.mp4"><img src="assets/preview_straighten_pillow_r17a.webp" alt="Straighten the pillow" width="100%"></a>
+      <p><b>Straighten the pillow</b><br>R1-7a (Recorded task demo)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_tidy_quilt_r17a.mp4"><img src="assets/preview_tidy_quilt_r17a.webp" alt="Tidy the quilt" width="100%"></a>
+      <p><b>Tidy the quilt</b><br>R1-7a (Recorded task demo)</p>
+    </td>
+  </tr>
 </table>
 
 Click a preview to watch the full video. The demos are sped up, and part of the waiting time for model reasoning and network requests has been trimmed.
@@ -110,6 +138,12 @@ Click a preview to watch the full video. The demos are sped up, and part of the 
   <tr><td>Chinese chess</td><td><a href="skills/g1d-chess/README.md">g1d-chess</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>Gomoku</td><td><a href="skills/g1d-gomoku/README.md">g1d-gomoku</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>Shirt folding</td><td><a href="skills/g1d-fold-cloth/README.md">g1d-fold-cloth</a></td><td>G1-D</td><td>Gemini4-Neon</td></tr>
+  <tr><td>Open the curtain</td><td><a href="skills/r17a-open-curtain/README.md">r17a-open-curtain</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
+  <tr><td>Put an empty bottle in the bin</td><td><a href="skills/r17a-put-empty-bottle-in-bin/README.md">r17a-put-empty-bottle-in-bin</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
+  <tr><td>Put laundry in the hamper</td><td><a href="skills/r17a-put-laundry-in-hamper/README.md">r17a-put-laundry-in-hamper</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
+  <tr><td>Put shoes on the rack</td><td><a href="skills/r17a-put-shoes-on-rack/README.md">r17a-put-shoes-on-rack</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
+  <tr><td>Straighten the pillow</td><td><a href="skills/r17a-straighten-pillow/README.md">r17a-straighten-pillow</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
+  <tr><td>Tidy the quilt</td><td><a href="skills/r17a-tidy-quilt/README.md">r17a-tidy-quilt</a></td><td>R1-7a</td><td>Pending end-to-end validation</td></tr>
   <tr><td colspan="4" align="center">More coming soon…</td></tr>
 </table>
 
@@ -149,6 +183,12 @@ unitree_robotskills/
     ├── g1d-chess/            # Chinese chess on G1-D: reads the board, picks a move with an engine, moves pieces with either hand
     ├── g1d-gomoku/           # Gomoku on G1-D: reads the board from four cameras, picks a point, then picks and places the stone
     ├── g1d-fold-cloth/       # shirt folding on G1-D: reads head and wrist images and folds a flat shirt in seven stages
+    ├── r17a-open-curtain/                # R1-7a Open the curtain
+    ├── r17a-put-empty-bottle-in-bin/     # R1-7a Put an empty bottle in the bin
+    ├── r17a-put-laundry-in-hamper/       # R1-7a Put laundry in the hamper
+    ├── r17a-put-shoes-on-rack/           # R1-7a Put shoes on the rack
+    ├── r17a-straighten-pillow/           # R1-7a Straighten the pillow
+    ├── r17a-tidy-quilt/                  # R1-7a Tidy the quilt
     ├── ...                   # more coming soon…
     └── <robot>-<task>/       # layout of every skill
         ├── SKILL.md          # instructions for the agent
