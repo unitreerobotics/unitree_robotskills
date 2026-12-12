@@ -60,31 +60,31 @@
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_open_curtain_r1d.mp4"><img src="assets/preview_open_curtain_r1d.webp" alt="打开窗帘" width="100%"></a>
-      <p><b>打开窗帘</b><br>R1-D (任务演示录像)</p>
+      <p><b>打开窗帘</b><br>R1-D (Fable5.2)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_put_empty_bottle_in_bin_r1d.mp4"><img src="assets/preview_put_empty_bottle_in_bin_r1d.webp" alt="空瓶入桶" width="100%"></a>
-      <p><b>空瓶入桶</b><br>R1-D (任务演示录像)</p>
+      <p><b>空瓶入桶</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_put_laundry_in_hamper_r1d.mp4"><img src="assets/preview_put_laundry_in_hamper_r1d.webp" alt="衣服入篓" width="100%"></a>
-      <p><b>衣服入篓</b><br>R1-D (任务演示录像)</p>
+      <p><b>衣服入篓</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_put_shoes_on_rack_r1d.mp4"><img src="assets/preview_put_shoes_on_rack_r1d.webp" alt="鞋子上架" width="100%"></a>
-      <p><b>鞋子上架</b><br>R1-D (任务演示录像)</p>
+      <p><b>鞋子上架</b><br>R1-D (Fable5.2)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_straighten_pillow_r1d.mp4"><img src="assets/preview_straighten_pillow_r1d.webp" alt="摆正枕头" width="100%"></a>
-      <p><b>摆正枕头</b><br>R1-D (任务演示录像)</p>
+      <p><b>摆正枕头</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_tidy_quilt_r1d.mp4"><img src="assets/preview_tidy_quilt_r1d.webp" alt="整理被子" width="100%"></a>
-      <p><b>整理被子</b><br>R1-D (任务演示录像)</p>
+      <p><b>整理被子</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_marker_sort.zh.mp4"><img src="assets/preview_marker_sort.zh.webp" alt="R1-7a 马克笔整理" width="100%"></a>
@@ -179,12 +179,12 @@ unitree_robotskills/
     ├── r1d-draw/             # R1-D 绘画：按参考图规划笔画、测量纸面，再执行作画
     ├── r1d-chess/            # R1-D 中国象棋：看图识别棋局、引擎选着，双臂抓放走子
     ├── r1d-sandwich/         # R1-D 三明治制作：看图定位食材，双臂完成一份三明治
-    ├── r1d-open-curtain/                # R1-D 打开窗帘
-    ├── r1d-put-empty-bottle-in-bin/     # R1-D 空瓶入桶
-    ├── r1d-put-laundry-in-hamper/       # R1-D 衣服入篓
-    ├── r1d-put-shoes-on-rack/           # R1-D 鞋子上架
-    ├── r1d-straighten-pillow/           # R1-D 摆正枕头
-    ├── r1d-tidy-quilt/                  # R1-D 整理被子
+    ├── r1d-open-curtain/     # R1-D 打开窗帘：识别可夹持的褶皱并拉开窗帘
+    ├── r1d-put-empty-bottle-in-bin/ # R1-D 空瓶入桶：抓取空瓶并投入垃圾桶
+    ├── r1d-put-laundry-in-hamper/ # R1-D 衣服入篓：抓取衣物并放入洗衣篓
+    ├── r1d-put-shoes-on-rack/ # R1-D 鞋子上架：抓取鞋子并放到鞋架上
+    ├── r1d-straighten-pillow/ # R1-D 摆正枕头：夹持枕头两侧并调整摆放
+    ├── r1d-tidy-quilt/       # R1-D 整理被子：夹起松散的被角并铺到床面上
     ├── r17a-marker-sort/     # R1-7a 马克笔整理：把散落的马克笔按颜色编号插回笔盒
     ├── r17a-bathroom-tidy/   # R1-7a 洗漱台整理：仅凭腕部相机把牙具放回杯中、瓶子立回原位
     ├── g1d-draw/             # G1-D 绘画：按参考图规划笔画、测量纸面，再执行作画

@@ -60,31 +60,31 @@
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_open_curtain_r1d.mp4"><img src="assets/preview_open_curtain_r1d.webp" alt="Open the curtain" width="100%"></a>
-      <p><b>Open the curtain</b><br>R1-D (Recorded task demo)</p>
+      <p><b>Open the curtain</b><br>R1-D (Fable5.2)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_put_empty_bottle_in_bin_r1d.mp4"><img src="assets/preview_put_empty_bottle_in_bin_r1d.webp" alt="Put an empty bottle in the bin" width="100%"></a>
-      <p><b>Put an empty bottle in the bin</b><br>R1-D (Recorded task demo)</p>
+      <p><b>Put an empty bottle in the bin</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_put_laundry_in_hamper_r1d.mp4"><img src="assets/preview_put_laundry_in_hamper_r1d.webp" alt="Put laundry in the hamper" width="100%"></a>
-      <p><b>Put laundry in the hamper</b><br>R1-D (Recorded task demo)</p>
+      <p><b>Put laundry in the hamper</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_put_shoes_on_rack_r1d.mp4"><img src="assets/preview_put_shoes_on_rack_r1d.webp" alt="Put shoes on the rack" width="100%"></a>
-      <p><b>Put shoes on the rack</b><br>R1-D (Recorded task demo)</p>
+      <p><b>Put shoes on the rack</b><br>R1-D (Fable5.2)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_straighten_pillow_r1d.mp4"><img src="assets/preview_straighten_pillow_r1d.webp" alt="Straighten the pillow" width="100%"></a>
-      <p><b>Straighten the pillow</b><br>R1-D (Recorded task demo)</p>
+      <p><b>Straighten the pillow</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_tidy_quilt_r1d.mp4"><img src="assets/preview_tidy_quilt_r1d.webp" alt="Tidy the quilt" width="100%"></a>
-      <p><b>Tidy the quilt</b><br>R1-D (Recorded task demo)</p>
+      <p><b>Tidy the quilt</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_marker_sort.mp4"><img src="assets/preview_marker_sort.webp" alt="Marker sorting on R1-7a" width="100%"></a>
@@ -179,12 +179,12 @@ unitree_robotskills/
     ├── r1d-draw/             # painting on R1-D: plans strokes from a reference image, measures the paper, then paints
     ├── r1d-chess/            # Chinese chess on R1-D: reads the board, picks a move with an engine, moves pieces with both arms
     ├── r1d-sandwich/         # sandwich making on R1-D: locates the ingredients from images and makes a sandwich with both arms
-    ├── r1d-open-curtain/                # R1-D Open the curtain
-    ├── r1d-put-empty-bottle-in-bin/     # R1-D Put an empty bottle in the bin
-    ├── r1d-put-laundry-in-hamper/       # R1-D Put laundry in the hamper
-    ├── r1d-put-shoes-on-rack/           # R1-D Put shoes on the rack
-    ├── r1d-straighten-pillow/           # R1-D Straighten the pillow
-    ├── r1d-tidy-quilt/                  # R1-D Tidy the quilt
+    ├── r1d-open-curtain/     # curtain opening on R1-D: grips a fold and pulls the curtain open
+    ├── r1d-put-empty-bottle-in-bin/ # bottle disposal on R1-D: picks up an empty bottle and drops it into a bin
+    ├── r1d-put-laundry-in-hamper/ # laundry collection on R1-D: picks up laundry and drops it into a hamper
+    ├── r1d-put-shoes-on-rack/ # shoe storage on R1-D: picks up shoes and places them on a rack
+    ├── r1d-straighten-pillow/ # pillow arrangement on R1-D: grips both sides and aligns the pillow
+    ├── r1d-tidy-quilt/       # quilt tidying on R1-D: grips a loose corner and spreads it over the bed
     ├── r17a-marker-sort/     # marker sorting on R1-7a: puts scattered markers back into the box in colour-number order
     ├── r17a-bathroom-tidy/   # bathroom counter tidy on R1-7a: with the wrist camera only, puts brushes into cups and stands bottles upright
     ├── g1d-draw/             # painting on G1-D: plans strokes from a reference image, measures the paper, then paints
