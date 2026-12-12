@@ -1,0 +1,7 @@
+numpy>=1.24
+opencv-python-headless>=4.8
+pillow>=10.0
+pyyaml>=6.0
+mujoco==3.17.0          # IK and self-collision checks run on the R1-D URDF in MuJoCo; the version the steps were tuned with
+mcp>=2.3,<3
+# unitree_sdk2py with CycloneDDS: install from https://github.com/unitreerobotics/unitree_sdk2_python

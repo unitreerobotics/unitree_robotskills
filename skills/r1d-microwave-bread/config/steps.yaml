@@ -1,0 +1,214 @@
+# Tuned values of each step, by the step's skill name. Lengths in meters, angles in degrees unless the name says.
+# Measured on one R1-D at one worktop; check them again on another robot or site.
+
+locate-microwave:
+  edge_contrast:    30.0      # grey-level drop across an edge for an outline point to count as found
+  edge_bias_px:     0.3       # how far a whole edge may be misread without the fit knowing
+  search_near_m:    0.16      # search range around an earlier pose
+  search_side_m:    0.15      # search range sideways around the pixel hints
+  search_yaw_deg:   15.0      # search turns up to this either way
+  tries:            4         # fits started from this many of the rough search's best places
+  min_points:       30        # reject a fit with fewer outline points found
+  min_share:        0.5       # reject a fit that found less than this share of the visible points
+  max_rms_px:       1.0       # reject a fit whose points lie farther than this from the image edges (RMS)
+  max_out_share:    0.12      # reject a fit where more than this share of the outline is not dark just inside
+  max_edge_off_px:  2.0       # reject a fit with a whole edge this far off where the known lengths put it
+  max_err_m:        0.02      # reject a fit whose own position error estimate exceeds this
+  max_err_deg:      3.0       # or whose heading error estimate exceeds this
+  rival_share:      0.85      # reject a fit if a place beyond the allowed error fits at least this share as well
+  max_door_err_deg: 5.0       # take the door angle from the door's own edges when they fix it within this
+
+open-microwave-door:
+  stand_ahead_m:         0.6       # shut door's bar this far ahead of the base's turning centre
+  stand_side_m:          0.1       # and this far left of straight ahead
+  stand_tol_m:           0.04      # drive the base only if it stands farther than this from that place
+  door_stand_tol_m:      0.06      # the same, for the stand the door is opened from
+  stand_tol_deg:         4.0       # or if it faces more than this off the microwave's front
+  lift_m:                0.65      # lift height for all of the door work
+  bar_height_share:      0.6       # where along the bar the hand takes it (0 lower end, 1 upper)
+  bar_pre_m:             0.08      # hand planned this far in front of the bar, then goes in straight
+  bar_past_m:            0.03      # fingertips end this far past the bar's centre, bar between the pads
+  bar_feel_m:            0.03      # the last part of the way in, gone in checked steps
+  bar_step_m:            0.006     # size of those steps
+  pull_deg:              90.0      # most one pull asks of the arc
+  max_pulls:             3         # most pulls, each from a new stand, while the door is under push_from_deg
+  push_from_deg:         58.0      # a door at least this open is pushed the rest from inside
+  push_reach_m:          0.48      # for the push, base stands square with the start point this far ahead
+  push_side_m:           0.2       # and this far to the left
+  pull_speed_mps:        0.03      # hand speed along the arc
+  release_opening_m:     0.04      # gripper opening to let go of the 15 mm bar
+  release_back_m:        0.06      # then the hand backs off the bar this far along its fingers
+  open_enough_deg:       88.0      # a door the pull left less open than this is pushed the rest from inside
+  usable_deg:            60.0      # a failed push that leaves the door at least this open is accepted
+  hand_half_width_m:     0.028     # closed gripper's half-width about the line through its fingertips
+  push_clear_m:          0.08      # hand goes in this far right of the door's free edge
+  push_short_of_front_m: 0.1       # and forward to this far short of where the fingertips were on the bar
+  push_past_m:           -0.005    # push ends this far past where the hand's side meets the door at its stop
+  push_speed_mps:        0.03      # hand speed along the push
+  push_fine_m:           0.04      # push goes in one line to this far short of the stop, the rest in steps
+  push_step_m:           0.01      # step size there; each ends short once the door is at its stop
+  withdraw_side_m:       0.05      # coming away, the hand first moves this far right, off the door panel
+  withdraw_behind_m:     0.05      # then straight back until fingertips are this far behind the open door's end
+
+close-microwave-door:
+  shut_deg:         3.0       # a door this little open counts as shut
+  close_turn_deg:   55.0      # a door more open is first pushed right, from outside its left side, to this
+  close_side_x_m:   0.23      # that push runs this far in front of the hinge, nearer it than the bar
+  close_side_m:     0.32      # for that push, base stands square with the push start this far to its left
+  close_s_m:        0.29      # straight push meets the outer face this far from the hinge side, door at close_turn_deg
+  close_opening_m:  0.03      # gripper opening while the hand pushes
+  close_clear_m:    0.04      # hand planned this far off the face before it pushes
+  close_fine_m:     0.04      # push in goes in one line to this far short of its end, the rest in steps
+  close_step_m:     0.006     # step size there, each checked for whether the hand still moved
+  close_past_m:     0.002     # push on while the door gives, at most this far past the shut door's face
+  close_press_m:    0.02      # then one press of this to shut the door tight
+  close_press_s_m:  0.25      # press point this far from the door's hinge-side edge
+  close_shut_m:     0.008     # fingertips end this near the shut door's face
+  close_speed_mps:  0.03      # hand speed along the pushes
+  close_side_tol_m: 0.035     # after the push right, the hand must end this near the door at close_turn_deg
+  close_short_deg:  70.0      # a push right that ended short is enough if the door is then at most this open
+  close_back_m:     0.08      # coming away, the hand moves this far straight back
+
+touch-microwave-panel:
+  height_share:  0.55      # hand goes to the panel's middle across, at this share of the microwave's height
+  clear_m:       0.05      # hand planned this far in front of the panel, then goes in straight
+  fine_m:        0.015     # one line to at least this far short of the panel face, the rest in steps
+  step_m:        0.006     # step size there
+  past_m:        0.02      # steps go at most this far past the measured panel face
+  raise_ahead_m: 0.42      # before the base drives, the closed hand is raised onto the panel's line this far ahead
+  stand_reach_m: 0.48      # base drives once along its heading until the hand's target is this far ahead
+  stand_tol_m:   0.08      # drive only if that target is farther than this from stand_reach_m
+  side_min_m:    0.04      # panel at least this far right of straight ahead; the base is not moved sideways
+  side_max_m:    0.42      # and at most this far, else stance_off
+  max_off_deg:   20.0      # base heading at most this far off facing the microwave, else stance_off
+  back_m:        0.08      # coming away, base carries the hand back as far as it drove in, at least this
+
+locate-plate:
+  edge_contrast:        8.0       # least colour-plus-brightness contrast of the plate against its surroundings
+  inside_edge_contrast: 6.0       # the same inside the microwave
+  edge_bias_px:         0.3       # how far the whole rim may be misread without the fit knowing
+  pixel_off:            12.0      # how many pixels a given plate pixel may be off
+  search_m:             0.06      # and at least this far around it, on the surface it stands on
+  search_near_m:        0.12      # search range around an earlier place
+  free_in_m:            0.33      # with no pixel or earlier place, search the free worktop this far in from its edge
+  search_step_m:        0.02      # rough search grid spacing
+  tries:                3         # fits started from this many of the rough search's best places
+  min_disc:             0.45      # least likeness to a plate-sized disc for a find to count
+  min_points:           10        # reject a fit with fewer far-rim points found
+  min_share:            0.5       # reject a fit that found less than this share of the visible points
+  max_rms_px:           1.0       # reject a fit whose points lie farther than this from the image edges (RMS)
+  max_err_m:            0.03      # reject a fit whose own error estimate exceeds this
+  inside_prior_m:       0.08      # inside the microwave: spread of the likeliest-place weighting around the middle
+  rough_err_m:          0.04      # error given to such a likeliest place
+
+take-plate:
+  stand_edge_ahead_m: 0.6       # worktop's front edge this far ahead of the turning centre while the arm swings out
+  stand_side_m:       0.1       # plate centre this far to the hand's side of straight ahead
+  stand_tol_m:        0.04      # drive the base only if it stands farther than this from that place
+  stand_tol_deg:      4.0       # or if it faces more than this off the worktop's edge
+  lift_below_top_m:   0.08      # lift this far below the worktop for the reach
+  reach_ahead_m:      0.42      # hand planned this far ahead of the base for the reach
+  reach_above_top_m:  0.15      # and this far above the worktop
+  short_of_rim_m:     0.05      # base carries the hand until fingertips are this far short of the rim (along fingers)
+  short_of_rim_min_m: 0.015     # but never less than this
+  edge_margin_m:      0.04      # fingertips come down at least this far behind the worktop's front edge
+  edge_min_ahead_m:   0.26      # base stops with the worktop's edge no nearer than this
+  lower_m:            0.07      # then the lift goes down by this
+  touch_max_m:        0.05      # then the hand goes down by touch at most this far, twice
+  confirm_m:          0.02      # a touch counts once a second touch this much further down meets the same at once
+  confirm_tol_m:      0.006     # and ends no more than this below the first
+  finger_below_tip_m: 0.03      # with the gripper open 0.04, the lower finger lies this far below the fingertip point
+  surface_tol_m:      0.02      # a touch ending farther than this from the configured surface height did not find it
+  under_rim_m:        0.03      # lower finger slides in until its tip is this far inside the measured rim
+  slide_speed_mps:    0.02      # hand speed along the worktop
+  slide_short_m:      0.004     # gripper closes only once the hand is within this of where the slide sent it
+  slide_top_ups:      2         # most times a hand left short is sent on before the gripper closes
+  retry_more_m:       0.02      # slide in this much further per retry, after a close on nothing or a plate left behind
+  tries:              3         # gripper closes at most this many times before the step gives up
+  close_force_n:      20.0      # gripper closes all the way, once, with this force
+  close_tip_deg:      20.0      # hand tipped down this much about its tool point before the gripper closes
+  held_min_m:         0.002     # a closed gripper measuring less holds nothing
+  held_max_m:         0.012     # one measuring this or more holds something on the plate, not the rim
+  lost_below_m:       0.0018    # a hand holding the plate has lost it once its gripper measures less than this
+  open_m:             0.04      # gripper opening for going in under the rim and for letting go
+  check_rise_m:       0.03      # lift goes up this much before the hold is checked again
+  carry_tip_z_m:      1.0       # fingertip height for the carry, as far as the lift allows
+  level_tol_deg:      4.0       # plate is level once the fingers' closing direction is within this of upright
+  level_first_deg:    15.0      # a plate just taken is tipped down this much at once, without looking
+  level_clear_m:      0.04      # lift goes up this much before a plate just taken is tipped down
+  level_max_tilt_deg: 45.0      # most the hand is tipped in one try
+  level_pitch_deg:    -50.0     # fingers' pitch (negative: tips down) set when the image cannot level the plate
+  level_tries:        4         # most tips before the plate is left hanging as it is
+  level_speed_deg_s:  10.0      # tipping speed
+  carry_ahead_m:      0.35      # hand drawn back to this far ahead of the turning centre before the base moves
+  low_ahead_m:        0.12      # lower-plate: hand brought back to this far ahead of the turning centre
+  low_side_m:         0.2       # and this far to the hand's side of the middle
+  low_below_lift_m:   0.05      # then straight down as far as the arm reaches, at most this far below the lift height
+  rim_in_m:           0.01      # a held rim lies this far in from the fingertips (plate centre: radius minus this)
+  set_above_m:        0.05      # setting down: the fingertip first goes down to this far above the surface
+  set_touch_max_m:    0.06      # then down by touch at most this far
+  held_tip_above_m:   0.015     # fingertip reads this far above the surface when a held plate's near side stands on it
+  set_back_m:         0.1       # after letting go on a worktop, the hand backs out this far along its fingers, level
+  set_rise_m:         0.07      # then the lift goes up this much before the base backs away
+  plate_in_max_m:     0.33      # plate centre at most this far in from the worktop's front edge
+
+insert-plate:
+  stand_front_ahead_m:       0.75      # at the opening, the microwave's front this far ahead of the turning centre
+  stand_mid_left_m:          0.12      # and the opening's middle this far left of straight ahead
+  stand_tol_m:               0.04      # base moved sideways again only if more than this off that line
+  stand_left_tol_m:          0.06      # base may end this much further toward the door than stand_mid_left_m
+  stand_tol_deg:             2.0       # base turned again only if it faces more than this off the microwave's front
+  face_max_deg:              20.0      # the way in is planned only for a base facing the microwave within this
+  back_speed_mps:            0.1       # speed of straight legs toward and away from the worktop, plate in hand
+  side_speed_mps:            0.05      # speed of the leg along the worktop, driven backward for the right hand
+  turn_speed_deg_s:          15.0      # speed of the quarter turns
+  carry_radius_m:            0.45      # fingertip within this of the turning centre before the base drives or turns
+  tip_above_floor_min_m:     0.0       # while the base moves, fingertip no lower than this above the oven floor
+  tip_above_floor_max_m:     0.1       # and no higher than this
+  door_min_deg:              85.0      # door must stand open at least this far
+  door_clear_m:              0.22      # base goes in only if the open door's free edge is this far left of its axis
+  enter_above_floor_m:       0.05      # fingertip height above the oven floor while the plate goes in
+  in_finger_pitch_deg:       -32.0     # fingers' pitch as the plate goes into the opening
+  aim_left_of_mid_m:         0.01      # plate centre aimed this far left of the opening's middle
+  line_up_tol_m:             0.03      # plate centre must be within this of its aim before it goes in
+  front_ahead_m:             0.43      # base carries the plate in until the microwave's front is this far ahead
+  front_min_ahead_m:         0.4       # when the arm runs out of reach the base comes nearer, but not nearer than this
+  carry_step_m:              0.1       # base step length with the hand held out
+  carry_speed_mps:           0.05      # base speed for those steps
+  in_speed_mps:              0.04      # hand speed for its own moves with the plate
+  near_rim_in_m:             0.06      # plate goes in until its near rim is this far past the oven floor's front edge
+  near_rim_min_m:            0.03      # plate set down only if its near rim is at least this far past that edge
+  back_out_m:                0.06      # after letting go, the hand backs out this far along its fingers, level
+  hand_half_width_m:         0.035     # gripper half-width about the line through its fingertips
+  side_clear_m:              0.01      # least room from the hand to the opening's side, checked before going in
+  leave_edge_ahead_m:        0.6       # base carries the empty hand out until the worktop's edge is this far ahead
+  mouth_gap_m:               0.03      # base first carries the plate until its far rim is this far short of the front
+  go_turn_behind_m:          0.72      # the turn away from the door is made this far out from the microwave's front
+  go_line_short_m:           0.0       # the diagonal aims this far in front of the stand, along the microwave's front
+  go_nudge_m:                0.04      # forward step before a turn of go_big_deg or more after a backward leg
+  go_big_deg:                30.0      # a turn at least this big tends to stick, and takes the nudge first
+  go_max_deg:                65.0      # the diagonal's turn off square, at most
+  go_fix_deg:                30.0      # the same in a later try at the stand, where the way left is short
+  go_turn_tol_deg:           6.0       # tolerance on the diagonal's heading
+  go_free_m:                 0.08      # forward step to free a turn the worktop behind held back
+  go_plate_keep_m:           0.05      # plate rim keeps this far off the microwave, open door and cabinet face
+  go_face_keep_m:            0.03      # base keeps this far off the cabinet face on a forward leg
+  slant_deg:                 28.0      # plate brought in with the base turned this far off square toward the door
+  slant_join_m:              0.7       # base joins that slanted line no nearer than this behind the microwave's front
+  slant_turn_max_deg:        100.0     # each of the two turns onto the slanted way is at most this
+  slant_back_m:              0.9       # and the join is no further back than this behind the microwave's front
+  slant_front_ahead_m:       0.46      # slanted way: base carries the plate in until the front is this far ahead
+  slant_step_m:              0.05      # slanted way: legs toward the opening with the plate are driven in steps of this
+  slant_door_keep_m:         0.05      # least gap from the plate's rim to the open door's slab at the end of a step
+  slant_yaw_tol_deg:         3.0       # base turned back to the leg's heading first if more than this off it
+  slant_arm_door_keep_m:     0.05      # base goes no further than leaves the other arm this far from the open door
+  slant_reach_ahead_max_m:   0.54      # fail arm_meets_door if the base stopped with the front farther ahead than this
+  enter_rim_gap_m:           0.05      # taking out: the open hand comes in to this far short of the plate's near rim
+  out_front_m:               0.43      # taking out: base comes in to this far behind the microwave's front
+  turn_to_plate_deg:         10.0      # taking out: base turns at the stand at most this much toward the plate
+  cavity_in_m:               0.07      # taking out: lower finger slides in to this far past the rim's outer edge
+  cavity_close_force_n:      25.0      # gripper closing force on the rim
+  cavity_rise_m:             0.05      # and the lift rises this much to see the plate come along
+  cavity_edge_margin_m:      0.03      # taking out: fingertips come down at least this far past the oven floor's edge
+  cavity_lower_m:            0.02      # taking out: lift lowers this much before touching the oven floor; 0 skips it
+  cavity_finger_below_tip_m: 0.015     # taking out: fingertip height above the oven floor with the lower finger on it

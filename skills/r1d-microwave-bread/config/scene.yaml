@@ -1,0 +1,50 @@
+# Scene lengths the steps work from, in meters; heights are from the floor.
+# "measured": change them for another site.
+# "estimated": not measured; only body_depth is read, as the size of the box the carried plate keeps off.
+
+microwave_worktop:
+  measured:
+    worktop_z: 0.85                 # top of the worktop
+    worktop_front_to_face: 0.04     # worktop front edge to the microwave's front (the shut door's outer face)
+    worktop_overhang: 0.015         # worktop front edge ahead of the cabinet doors below; no toe space
+    body_width: 0.59
+    body_height: 0.39
+    opening_width: 0.315
+    opening_height: 0.195
+    opening_depth: 0.32
+    cavity_floor_z: 0.95            # cavity floor; no turntable
+    opening_right_to_body_right: 0.16
+    opening_left_to_body_left: 0.115
+    door_width: 0.39
+    door_thickness: 0.03
+    door_height: 0.26
+    door_from_body_ends: 0.065      # door's upper and lower edge in from the body's top and bottom
+    pocket_depth: 0.03              # depth of the front pocket the door shuts into, face flush with the front
+    pocket_step: 0.035              # pocket floor below the cavity floor
+    door_left_to_body_left: 0.08
+    hinge_from_door_left: 0.01      # hinge line in from the door's left edge
+    hinge_behind_face: 0.01         # hinge line behind the door's outer face
+    bar_diameter: 0.015             # the handle: an upright round bar at the door's right edge
+    bar_from_door_right: 0.025      # bar centre in from the door's right edge
+    bar_ahead_of_face: 0.035        # bar centre ahead of the door's outer face
+    bar_bottom_z: 0.925
+    bar_top_z: 1.16
+    door_stop_deg: 90.0             # fully open; let go, the door stays where it is
+    plate_diameter: 0.20
+    plate_rim_above_worktop: 0.03   # rim's upper side above the worktop
+    plate_rim_thickness: 0.003
+    free_worktop_right: 0.46        # microwave's right side to the next appliance
+    left_side_to_wall: 0.0          # the microwave's left side and back stand against the wall
+    back_to_wall: 0.0
+    aisle_width: 1.50               # worktop front edge to the worktop behind the robot
+    worktop_behind_length: 1.0      # that worktop's length along the aisle, its middle facing the microwave's middle
+  estimated:
+    body_depth: 0.40
+    door_mass: 1.2
+    plate_flat_radius: 0.081        # radius of the plate's flat bottom, inside its wall
+    bread_side: 0.09
+    bread_mass: 0.03
+
+dining_table:
+  measured:
+    top_z: 0.39                     # upper side of the glass top; transparent, so no image shows it

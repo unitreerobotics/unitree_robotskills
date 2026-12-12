@@ -1,0 +1,49 @@
+# R1-D with Dex1 grippers: facts and limits read by src/robot/r1d.py and the tools.
+default_camera: head
+frame:
+  max_age_s: 120.0      # oldest view a motion may use (s); the model can think 60-90 s between a look and a move
+safety:
+  base:
+    max_speed_mps: 0.3
+    max_turn_radps: 0.4
+    max_distance_m: 1.5   # longest leg per call
+    max_turn_rad: 3.2
+  arm:
+    force_limit_n: 30.0
+    free_move_force_limit_n: 40.0
+    retracted_radius_m: 0.55   # the base stays still while a hand is farther out than this
+  min_lift_without_kinematics_m: 0.15   # lift floor without a kinematic model, unknown posture
+  min_lift_front_without_kinematics_m: 0.04  # lift floor without a kinematic model, front posture: covers the 0.3 rad posture tolerance, wrist anywhere
+  floor_margin_m: 0.03   # set_lift keeps every fingertip this far above the floor: the lift is strong
+  guarded_floor_z_m: -0.10  # guarded_move may aim this far below the floor (calibration error); it stops on contact
+geometry:
+  footprint_radius_m: 0.42
+  base_box_m: [-0.265, 0.265, 0.242]   # (x_min, x_max, y_half) of the base about its turning center, from the URDF
+lift:
+  soft_limit_m: [0.0, 0.84]     # zero is 5 mm above the mechanical stop
+base:
+  # m/s at linear.x = 1; keep the base in MID gear: a faster gear is invisible in the feedback and lengthens moves
+  gear_vmax_mps: 1.0
+  # positive angular.z turns RIGHT on this robot (Unitree's document says left), so the sign is flipped
+  turn_sign: -1
+arm:
+  # starting gravity feedforward gain: the real arm is heavier than the model (R1dArm.settle tunes it)
+  gravity_gain: 1.35
+gripper:
+  slots: {left: 31, right: 33}   # Dex1 motor slots on rt/lowcmd; q from 0 closed to about 5.41 open
+cameras:
+  wrist: {left: JR0001, right: JR0002}   # by USB name; /dev/videoN numbers can change
+  switch_services: true                  # at startup: video_hub off, stereo_patch_pc1 on, or the head camera stays dark
+postures:
+  rest:     # arms hanging, the robot's own resting pose
+    left: [0.07, 0.0, 0.0, 1.44, 0.0, 0.0, 0.0]
+    right: [0.07, 0.0, 0.0, 1.44, 0.0, 0.0, 0.0]
+  tuck:
+    left: [-0.2, 0.25, 0.0, 1.9, 0.0, 0.0, 0.0]
+    right: [-0.2, -0.25, 0.0, 1.9, 0.0, 0.0, 0.0]
+  front:  # forearm level, 17 deg outward: fingertips clear the floor at the lowest lift, hand within retracted radius
+    left: [0.07, 0.0, 0.3, -0.17, 0.0, 0.0, 0.0]
+    right: [0.07, 0.0, -0.3, -0.17, 0.0, 0.0, 0.0]
+  ready:
+    left: [-0.9, 0.3, 0.0, 1.5, 0.0, 0.0, 0.0]
+    right: [-0.9, -0.3, 0.0, 1.5, 0.0, 0.0, 0.0]
