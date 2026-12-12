@@ -59,34 +59,6 @@
       <p><b>三明治制作</b><br>R1-D（Fable5.2）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_marker_sort.zh.mp4"><img src="assets/preview_marker_sort.zh.webp" alt="R1-7a 马克笔整理" width="100%"></a>
-      <p><b>马克笔整理</b><br>R1-7a（Fable5.2）</p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_bathroom_tidy.zh.mp4"><img src="assets/preview_bathroom_tidy.zh.webp" alt="R1-7a 洗漱台整理" width="100%"></a>
-      <p><b>洗漱台整理</b><br>R1-7a（Fable5.2）</p>
-    </td>
-    <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_draw.mp4"><img src="assets/preview_draw.webp" alt="G1-D 绘画" width="100%"></a>
-      <p><b>绘画</b><br>G1-D（GPT6-Astra）</p>
-    </td>
-    <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_gomoku.mp4"><img src="assets/preview_gomoku.webp" alt="G1-D 五子棋" width="100%"></a>
-      <p><b>五子棋</b><br>G1-D（GPT6-Astra）</p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_chess.mp4"><img src="assets/preview_chess.webp" alt="G1-D 中国象棋" width="100%"></a>
-      <p><b>中国象棋</b><br>G1-D（GPT6-Astra）</p>
-    </td>
-    <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_fold_cloth_g1d.mp4"><img src="assets/preview_fold_cloth_g1d.webp" alt="G1-D 叠衣" width="100%"></a>
-      <p><b>叠衣</b><br>G1-D（Gemini4-Neon）</p>
-    </td>
-    <td align="center" colspan="2" width="33%">
       <a href="assets/demo_open_curtain_r17a.mp4"><img src="assets/preview_open_curtain_r17a.webp" alt="打开窗帘" width="100%"></a>
       <p><b>打开窗帘</b><br>R1-7a (任务演示录像)</p>
     </td>
@@ -115,6 +87,34 @@
       <p><b>整理被子</b><br>R1-7a (任务演示录像)</p>
     </td>
     <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_marker_sort.zh.mp4"><img src="assets/preview_marker_sort.zh.webp" alt="R1-7a 马克笔整理" width="100%"></a>
+      <p><b>马克笔整理</b><br>R1-7a（Fable5.2）</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_bathroom_tidy.zh.mp4"><img src="assets/preview_bathroom_tidy.zh.webp" alt="R1-7a 洗漱台整理" width="100%"></a>
+      <p><b>洗漱台整理</b><br>R1-7a（Fable5.2）</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_draw.mp4"><img src="assets/preview_draw.webp" alt="G1-D 绘画" width="100%"></a>
+      <p><b>绘画</b><br>G1-D（GPT6-Astra）</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_gomoku.mp4"><img src="assets/preview_gomoku.webp" alt="G1-D 五子棋" width="100%"></a>
+      <p><b>五子棋</b><br>G1-D（GPT6-Astra）</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_chess.mp4"><img src="assets/preview_chess.webp" alt="G1-D 中国象棋" width="100%"></a>
+      <p><b>中国象棋</b><br>G1-D（GPT6-Astra）</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_fold_cloth_g1d.mp4"><img src="assets/preview_fold_cloth_g1d.webp" alt="G1-D 叠衣" width="100%"></a>
+      <p><b>叠衣</b><br>G1-D（Gemini4-Neon）</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
       <p><b>持续更新中…</b></p>
     </td>
   </tr>
@@ -132,18 +132,18 @@
   <tr><td>绘画</td><td><a href="skills/r1d-draw/README.zh.md">r1d-draw</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>中国象棋</td><td><a href="skills/r1d-chess/README.zh.md">r1d-chess</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>三明治制作</td><td><a href="skills/r1d-sandwich/README.zh.md">r1d-sandwich</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
-  <tr><td>马克笔整理</td><td><a href="skills/r17a-marker-sort/README.zh.md">r17a-marker-sort</a></td><td>R1-7a</td><td>DeepSeek 4.1 Flash<br>Claude Fable 5.2<br>GPT-6.1 Terra</td></tr>
-  <tr><td>洗漱台整理</td><td><a href="skills/r17a-bathroom-tidy/README.zh.md">r17a-bathroom-tidy</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
-  <tr><td>绘画</td><td><a href="skills/g1d-draw/README.zh.md">g1d-draw</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
-  <tr><td>中国象棋</td><td><a href="skills/g1d-chess/README.zh.md">g1d-chess</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
-  <tr><td>五子棋</td><td><a href="skills/g1d-gomoku/README.zh.md">g1d-gomoku</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
-  <tr><td>叠衣</td><td><a href="skills/g1d-fold-cloth/README.zh.md">g1d-fold-cloth</a></td><td>G1-D</td><td>Gemini4-Neon</td></tr>
   <tr><td>打开窗帘</td><td><a href="skills/r17a-open-curtain/README.zh.md">r17a-open-curtain</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td>空瓶入桶</td><td><a href="skills/r17a-put-empty-bottle-in-bin/README.zh.md">r17a-put-empty-bottle-in-bin</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td>衣服入篓</td><td><a href="skills/r17a-put-laundry-in-hamper/README.zh.md">r17a-put-laundry-in-hamper</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td>鞋子上架</td><td><a href="skills/r17a-put-shoes-on-rack/README.zh.md">r17a-put-shoes-on-rack</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td>摆正枕头</td><td><a href="skills/r17a-straighten-pillow/README.zh.md">r17a-straighten-pillow</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td>整理被子</td><td><a href="skills/r17a-tidy-quilt/README.zh.md">r17a-tidy-quilt</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>马克笔整理</td><td><a href="skills/r17a-marker-sort/README.zh.md">r17a-marker-sort</a></td><td>R1-7a</td><td>DeepSeek 4.1 Flash<br>Claude Fable 5.2<br>GPT-6.1 Terra</td></tr>
+  <tr><td>洗漱台整理</td><td><a href="skills/r17a-bathroom-tidy/README.zh.md">r17a-bathroom-tidy</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>绘画</td><td><a href="skills/g1d-draw/README.zh.md">g1d-draw</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
+  <tr><td>中国象棋</td><td><a href="skills/g1d-chess/README.zh.md">g1d-chess</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
+  <tr><td>五子棋</td><td><a href="skills/g1d-gomoku/README.zh.md">g1d-gomoku</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
+  <tr><td>叠衣</td><td><a href="skills/g1d-fold-cloth/README.zh.md">g1d-fold-cloth</a></td><td>G1-D</td><td>Gemini4-Neon</td></tr>
   <tr><td colspan="4" align="center">持续更新中…</td></tr>
 </table>
 
@@ -179,18 +179,18 @@ unitree_robotskills/
     ├── r1d-draw/             # R1-D 绘画：按参考图规划笔画、测量纸面，再执行作画
     ├── r1d-chess/            # R1-D 中国象棋：看图识别棋局、引擎选着，双臂抓放走子
     ├── r1d-sandwich/         # R1-D 三明治制作：看图定位食材，双臂完成一份三明治
-    ├── r17a-marker-sort/     # R1-7a 马克笔整理：把散落的马克笔按颜色编号插回笔盒
-    ├── r17a-bathroom-tidy/   # R1-7a 洗漱台整理：仅凭腕部相机把牙具放回杯中、瓶子立回原位
-    ├── g1d-draw/             # G1-D 绘画：按参考图规划笔画、测量纸面，再执行作画
-    ├── g1d-chess/            # G1-D 中国象棋：看图识别棋局、引擎选着，左右手抓放走子
-    ├── g1d-gomoku/           # G1-D 五子棋：四路相机识别棋局，自主选点并抓取落子
-    ├── g1d-fold-cloth/       # G1-D 叠衣：看头腕图像，按七个阶段折叠平铺短袖上衣
     ├── r17a-open-curtain/                # R1-7a 打开窗帘
     ├── r17a-put-empty-bottle-in-bin/     # R1-7a 空瓶入桶
     ├── r17a-put-laundry-in-hamper/       # R1-7a 衣服入篓
     ├── r17a-put-shoes-on-rack/           # R1-7a 鞋子上架
     ├── r17a-straighten-pillow/           # R1-7a 摆正枕头
     ├── r17a-tidy-quilt/                  # R1-7a 整理被子
+    ├── r17a-marker-sort/     # R1-7a 马克笔整理：把散落的马克笔按颜色编号插回笔盒
+    ├── r17a-bathroom-tidy/   # R1-7a 洗漱台整理：仅凭腕部相机把牙具放回杯中、瓶子立回原位
+    ├── g1d-draw/             # G1-D 绘画：按参考图规划笔画、测量纸面，再执行作画
+    ├── g1d-chess/            # G1-D 中国象棋：看图识别棋局、引擎选着，左右手抓放走子
+    ├── g1d-gomoku/           # G1-D 五子棋：四路相机识别棋局，自主选点并抓取落子
+    ├── g1d-fold-cloth/       # G1-D 叠衣：看头腕图像，按七个阶段折叠平铺短袖上衣
     ├── ...                   # 持续更新中…
     └── <机器人>-<任务>/      # 技能目录模板
         ├── SKILL.md          # 给 Agent 的操作说明
