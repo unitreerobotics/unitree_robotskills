@@ -59,32 +59,32 @@
       <p><b>Sandwich making</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_open_curtain_r17a.mp4"><img src="assets/preview_open_curtain_r17a.webp" alt="Open the curtain" width="100%"></a>
-      <p><b>Open the curtain</b><br>R1-7a (Recorded task demo)</p>
+      <a href="assets/demo_open_curtain_r1d.mp4"><img src="assets/preview_open_curtain_r1d.webp" alt="Open the curtain" width="100%"></a>
+      <p><b>Open the curtain</b><br>R1-D (Recorded task demo)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_put_empty_bottle_in_bin_r17a.mp4"><img src="assets/preview_put_empty_bottle_in_bin_r17a.webp" alt="Put an empty bottle in the bin" width="100%"></a>
-      <p><b>Put an empty bottle in the bin</b><br>R1-7a (Recorded task demo)</p>
+      <a href="assets/demo_put_empty_bottle_in_bin_r1d.mp4"><img src="assets/preview_put_empty_bottle_in_bin_r1d.webp" alt="Put an empty bottle in the bin" width="100%"></a>
+      <p><b>Put an empty bottle in the bin</b><br>R1-D (Recorded task demo)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_put_laundry_in_hamper_r17a.mp4"><img src="assets/preview_put_laundry_in_hamper_r17a.webp" alt="Put laundry in the hamper" width="100%"></a>
-      <p><b>Put laundry in the hamper</b><br>R1-7a (Recorded task demo)</p>
+      <a href="assets/demo_put_laundry_in_hamper_r1d.mp4"><img src="assets/preview_put_laundry_in_hamper_r1d.webp" alt="Put laundry in the hamper" width="100%"></a>
+      <p><b>Put laundry in the hamper</b><br>R1-D (Recorded task demo)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_put_shoes_on_rack_r17a.mp4"><img src="assets/preview_put_shoes_on_rack_r17a.webp" alt="Put shoes on the rack" width="100%"></a>
-      <p><b>Put shoes on the rack</b><br>R1-7a (Recorded task demo)</p>
+      <a href="assets/demo_put_shoes_on_rack_r1d.mp4"><img src="assets/preview_put_shoes_on_rack_r1d.webp" alt="Put shoes on the rack" width="100%"></a>
+      <p><b>Put shoes on the rack</b><br>R1-D (Recorded task demo)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_straighten_pillow_r17a.mp4"><img src="assets/preview_straighten_pillow_r17a.webp" alt="Straighten the pillow" width="100%"></a>
-      <p><b>Straighten the pillow</b><br>R1-7a (Recorded task demo)</p>
+      <a href="assets/demo_straighten_pillow_r1d.mp4"><img src="assets/preview_straighten_pillow_r1d.webp" alt="Straighten the pillow" width="100%"></a>
+      <p><b>Straighten the pillow</b><br>R1-D (Recorded task demo)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_tidy_quilt_r17a.mp4"><img src="assets/preview_tidy_quilt_r17a.webp" alt="Tidy the quilt" width="100%"></a>
-      <p><b>Tidy the quilt</b><br>R1-7a (Recorded task demo)</p>
+      <a href="assets/demo_tidy_quilt_r1d.mp4"><img src="assets/preview_tidy_quilt_r1d.webp" alt="Tidy the quilt" width="100%"></a>
+      <p><b>Tidy the quilt</b><br>R1-D (Recorded task demo)</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_marker_sort.mp4"><img src="assets/preview_marker_sort.webp" alt="Marker sorting on R1-7a" width="100%"></a>
@@ -132,12 +132,12 @@ Click a preview to watch the full video. The demos are sped up, and part of the 
   <tr><td>Painting</td><td><a href="skills/r1d-draw/README.md">r1d-draw</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Chinese chess</td><td><a href="skills/r1d-chess/README.md">r1d-chess</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Sandwich making</td><td><a href="skills/r1d-sandwich/README.md">r1d-sandwich</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
-  <tr><td>Open the curtain</td><td><a href="skills/r17a-open-curtain/README.md">r17a-open-curtain</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
-  <tr><td>Put an empty bottle in the bin</td><td><a href="skills/r17a-put-empty-bottle-in-bin/README.md">r17a-put-empty-bottle-in-bin</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
-  <tr><td>Put laundry in the hamper</td><td><a href="skills/r17a-put-laundry-in-hamper/README.md">r17a-put-laundry-in-hamper</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
-  <tr><td>Put shoes on the rack</td><td><a href="skills/r17a-put-shoes-on-rack/README.md">r17a-put-shoes-on-rack</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
-  <tr><td>Straighten the pillow</td><td><a href="skills/r17a-straighten-pillow/README.md">r17a-straighten-pillow</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
-  <tr><td>Tidy the quilt</td><td><a href="skills/r17a-tidy-quilt/README.md">r17a-tidy-quilt</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Open the curtain</td><td><a href="skills/r1d-open-curtain/README.md">r1d-open-curtain</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Put an empty bottle in the bin</td><td><a href="skills/r1d-put-empty-bottle-in-bin/README.md">r1d-put-empty-bottle-in-bin</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Put laundry in the hamper</td><td><a href="skills/r1d-put-laundry-in-hamper/README.md">r1d-put-laundry-in-hamper</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Put shoes on the rack</td><td><a href="skills/r1d-put-shoes-on-rack/README.md">r1d-put-shoes-on-rack</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Straighten the pillow</td><td><a href="skills/r1d-straighten-pillow/README.md">r1d-straighten-pillow</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Tidy the quilt</td><td><a href="skills/r1d-tidy-quilt/README.md">r1d-tidy-quilt</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Marker sorting</td><td><a href="skills/r17a-marker-sort/README.md">r17a-marker-sort</a></td><td>R1-7a</td><td>DeepSeek 4.1 Flash<br>Claude Fable 5.2<br>GPT-6.1 Terra</td></tr>
   <tr><td>Bathroom counter tidy</td><td><a href="skills/r17a-bathroom-tidy/README.md">r17a-bathroom-tidy</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Painting</td><td><a href="skills/g1d-draw/README.md">g1d-draw</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
@@ -147,7 +147,7 @@ Click a preview to watch the full video. The demos are sped up, and part of the 
   <tr><td colspan="4" align="center">More coming soon…</td></tr>
 </table>
 
-End-to-end hardware validation of the six R1-7a household skills is pending.
+End-to-end hardware validation of the six R1-D household skills is pending.
 
 ## 4. Quick Start
 
@@ -179,12 +179,12 @@ unitree_robotskills/
     ├── r1d-draw/             # painting on R1-D: plans strokes from a reference image, measures the paper, then paints
     ├── r1d-chess/            # Chinese chess on R1-D: reads the board, picks a move with an engine, moves pieces with both arms
     ├── r1d-sandwich/         # sandwich making on R1-D: locates the ingredients from images and makes a sandwich with both arms
-    ├── r17a-open-curtain/                # R1-7a Open the curtain
-    ├── r17a-put-empty-bottle-in-bin/     # R1-7a Put an empty bottle in the bin
-    ├── r17a-put-laundry-in-hamper/       # R1-7a Put laundry in the hamper
-    ├── r17a-put-shoes-on-rack/           # R1-7a Put shoes on the rack
-    ├── r17a-straighten-pillow/           # R1-7a Straighten the pillow
-    ├── r17a-tidy-quilt/                  # R1-7a Tidy the quilt
+    ├── r1d-open-curtain/                # R1-D Open the curtain
+    ├── r1d-put-empty-bottle-in-bin/     # R1-D Put an empty bottle in the bin
+    ├── r1d-put-laundry-in-hamper/       # R1-D Put laundry in the hamper
+    ├── r1d-put-shoes-on-rack/           # R1-D Put shoes on the rack
+    ├── r1d-straighten-pillow/           # R1-D Straighten the pillow
+    ├── r1d-tidy-quilt/                  # R1-D Tidy the quilt
     ├── r17a-marker-sort/     # marker sorting on R1-7a: puts scattered markers back into the box in colour-number order
     ├── r17a-bathroom-tidy/   # bathroom counter tidy on R1-7a: with the wrist camera only, puts brushes into cups and stands bottles upright
     ├── g1d-draw/             # painting on G1-D: plans strokes from a reference image, measures the paper, then paints
