@@ -118,7 +118,7 @@
   <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_plates_r1d.mp4"><img src="assets/preview_plates_r1d.webp" alt="R1-D 端盘子" width="100%"></a>
-      <p><b>端盘子</b><br>R1-D（Claude）</p>
+      <p><b>端盘子</b><br>R1-D（Fable5.2）</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_meeting_room_r1d.mp4"><img src="assets/preview_meeting_room_r1d.webp" alt="R1-D 会议室整理" width="100%"></a>
@@ -162,7 +162,7 @@
   <tr><td>整理卧室</td><td><a href="skills/r1d-tidy-bedroom/README.zh.md">r1d-tidy-bedroom</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>微波炉加热面包</td><td><a href="skills/r1d-microwave-bread/README.zh.md">r1d-microwave-bread</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>叠衣</td><td><a href="skills/r1d-fold-clothes/README.zh.md">r1d-fold-clothes</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
-  <tr><td>端盘子</td><td><a href="skills/r1d-plates-to-counter/README.zh.md">r1d-plates-to-counter</a></td><td>R1-D</td><td>Claude（型号未记录）</td></tr>
+  <tr><td>端盘子</td><td><a href="skills/r1d-plates-to-counter/README.zh.md">r1d-plates-to-counter</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>会议室整理</td><td><a href="skills/r1d-meeting-room-tidy/README.zh.md">r1d-meeting-room-tidy</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>马克笔整理</td><td><a href="skills/r17a-marker-sort/README.zh.md">r17a-marker-sort</a></td><td>R1-7a</td><td>DeepSeek 4.1 Flash<br>Claude Fable 5.2<br>GPT-6.1 Terra</td></tr>
   <tr><td>洗漱台整理</td><td><a href="skills/r17a-bathroom-tidy/README.zh.md">r17a-bathroom-tidy</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>

@@ -118,7 +118,7 @@
   <tr>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_plates_r1d.mp4"><img src="assets/preview_plates_r1d.webp" alt="Plates to counter on R1-D" width="100%"></a>
-      <p><b>Plates to counter</b><br>R1-D (Claude)</p>
+      <p><b>Plates to counter</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
       <a href="assets/demo_meeting_room_r1d.mp4"><img src="assets/preview_meeting_room_r1d.webp" alt="Meeting room tidy on R1-D" width="100%"></a>
@@ -162,7 +162,7 @@ Some demos are sped up or trimmed to shorten waits for model responses and netwo
   <tr><td>Tidy the bedroom</td><td><a href="skills/r1d-tidy-bedroom/README.md">r1d-tidy-bedroom</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Microwave bread heating</td><td><a href="skills/r1d-microwave-bread/README.md">r1d-microwave-bread</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Shirt folding</td><td><a href="skills/r1d-fold-clothes/README.md">r1d-fold-clothes</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
-  <tr><td>Plates to counter</td><td><a href="skills/r1d-plates-to-counter/README.md">r1d-plates-to-counter</a></td><td>R1-D</td><td>Claude (model not recorded)</td></tr>
+  <tr><td>Plates to counter</td><td><a href="skills/r1d-plates-to-counter/README.md">r1d-plates-to-counter</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Meeting room tidy</td><td><a href="skills/r1d-meeting-room-tidy/README.md">r1d-meeting-room-tidy</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Marker sorting</td><td><a href="skills/r17a-marker-sort/README.md">r17a-marker-sort</a></td><td>R1-7a</td><td>DeepSeek 4.1 Flash<br>Claude Fable 5.2<br>GPT-6.1 Terra</td></tr>
   <tr><td>Bathroom counter tidy</td><td><a href="skills/r17a-bathroom-tidy/README.md">r17a-bathroom-tidy</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>

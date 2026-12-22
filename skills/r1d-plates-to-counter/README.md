@@ -4,7 +4,7 @@ English | [中文](README.zh.md)
 
 A Unitree R1-D picks three plastic plates (blue, pink, purple) off the dining table in front of it one at a time, turns 180° and lays each one flat on the kitchen counter behind it.
 
-The grasp is a two-handed side pinch on the rim. An LLM agent (tested on real hardware with Claude Code) drives the robot verb by verb through `scripts/r1.sh` (dock, approach, nudge, close, carry, place, return). Before each grasp it looks at the two wrist-camera images itself and decides how many millimetres to move each hand. Motion, collision checks and turn verification are done in code; judgements that need a look at the image are left to the agent.
+The grasp is a two-handed side pinch on the rim. An LLM agent (tested on real hardware with Claude Code, model Claude Fable 5.2) drives the robot verb by verb through `scripts/r1.sh` (dock, approach, nudge, close, carry, place, return). Before each grasp it looks at the two wrist-camera images itself and decides how many millimetres to move each hand. Motion, collision checks and turn verification are done in code; judgements that need a look at the image are left to the agent.
 
 On 2026-11-14 the real robot placed all three plates in a single take: 64 minutes in total, blue 17, pink 22.5 and purple 16.5 minutes.
 
