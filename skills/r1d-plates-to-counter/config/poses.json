@@ -1,0 +1,39 @@
+{
+ "init_left": [
+  0.038,
+  0.735,
+  -0.028,
+  -0.108,
+  -0.053,
+  -0.287,
+  -0.173
+ ],
+ "init_right": [
+  0.038,
+  -0.735,
+  0.028,
+  -0.108,
+  0.053,
+  -0.287,
+  0.173
+ ],
+ "grasp_left": [
+  -0.247,
+  0.6482,
+  0.1289,
+  0.1914,
+  -1.3503,
+  0.5573,
+  -0.212
+ ],
+ "grasp_right": [
+  -0.247,
+  -0.6482,
+  -0.1289,
+  0.1914,
+  1.3503,
+  0.5573,
+  0.212
+ ],
+ "note": "operator hand-posed 2026-11-11: init = arms out ~42 deg, forearm level; grasp = gripper forward, slightly inward, wrist sinking (left arm posed, right = mirror)"
+}

@@ -12,7 +12,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License"></a>
     <a href="#demo"><img src="https://img.shields.io/badge/Robots-R1--D%20%7C%20R1--7a%20%7C%20G1--D%20%7C%20...-black" alt="Robots"></a>
     <a href="#skills"><img src="https://img.shields.io/badge/Models-DeepSeek%20%7C%20Qwen%20%7C%20Claude%20%7C%20GPT%20%7C%20...-6A5ACD" alt="Models"></a>
-    <a href="skills/"><img src="https://img.shields.io/badge/Skills-14-2E8B57" alt="Skills"></a>
+    <a href="skills/"><img src="https://img.shields.io/badge/Skills-16-2E8B57" alt="Skills"></a>
   </p>
 </div>
 
@@ -25,7 +25,7 @@
 3. **Several robots**: supports [R1-D](https://www.unitree.com/R1-D), [R1-7a](https://www.unitree.com/R1-7a), [G1-D](https://www.unitree.com/G1-D) and more; click a model to open its product page.
 4. **Several models**: supports DeepSeek, Qwen, Claude, GPT and other model families.
 5. **Several agent harnesses**: supports DeepSeek-Harness, Claude Code, Codex and other agent harnesses.
-6. **Many tasks, with room for more**: 14 skills across 11 kinds of task, with more to come, for hands-on trials, embodied AI research and real-world validation.
+6. **Many tasks, with room for more**: 16 skills across 13 kinds of task, with more to come, for hands-on trials, embodied AI research and real-world validation.
 
 <p align="center">
   <img src="assets/architecture.png" alt="RobotSkills architecture: agent harnesses and models on top, the Unitree RobotSkills library in the middle, and the R1-D, R1-7a and G1-D robots below" width="100%">
@@ -113,6 +113,17 @@
       <img src="assets/preview_fold_cloth_g1d.webp" alt="Shirt folding on G1-D" width="100%">
       <p><b>Shirt folding</b><br>G1-D (Gemini4-Neon)</p>
     </td>
+    <td colspan="2" width="33%"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_plates_r1d.mp4"><img src="assets/preview_plates_r1d.webp" alt="Plates to counter on R1-D" width="100%"></a>
+      <p><b>Plates to counter</b><br>R1-D (Claude)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/demo_meeting_room_r1d.mp4"><img src="assets/preview_meeting_room_r1d.webp" alt="Meeting room tidy on R1-D" width="100%"></a>
+      <p><b>Meeting room tidy</b><br>R1-D (Fable5.2)</p>
+    </td>
     <td align="center" colspan="2" width="33%">
       <p><b>More coming soon…</b></p>
     </td>
@@ -151,6 +162,8 @@ Some demos are sped up or trimmed to shorten waits for model responses and netwo
   <tr><td>Tidy the bedroom</td><td><a href="skills/r1d-tidy-bedroom/README.md">r1d-tidy-bedroom</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Microwave bread heating</td><td><a href="skills/r1d-microwave-bread/README.md">r1d-microwave-bread</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Shirt folding</td><td><a href="skills/r1d-fold-clothes/README.md">r1d-fold-clothes</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
+  <tr><td>Plates to counter</td><td><a href="skills/r1d-plates-to-counter/README.md">r1d-plates-to-counter</a></td><td>R1-D</td><td>Claude (model not recorded)</td></tr>
+  <tr><td>Meeting room tidy</td><td><a href="skills/r1d-meeting-room-tidy/README.md">r1d-meeting-room-tidy</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Marker sorting</td><td><a href="skills/r17a-marker-sort/README.md">r17a-marker-sort</a></td><td>R1-7a</td><td>DeepSeek 4.1 Flash<br>Claude Fable 5.2<br>GPT-6.1 Terra</td></tr>
   <tr><td>Bathroom counter tidy</td><td><a href="skills/r17a-bathroom-tidy/README.md">r17a-bathroom-tidy</a></td><td>R1-7a</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Painting</td><td><a href="skills/g1d-draw/README.md">g1d-draw</a></td><td>G1-D</td><td>GPT6-Astra</td></tr>
@@ -201,6 +214,8 @@ unitree_robotskills/
     ├── r1d-tidy-bedroom/     # bedroom tidying on R1-D: tidies the bed, shoes and laundry, opens the curtain and clears an empty bottle
     ├── r1d-microwave-bread/  # microwave bread heating on R1-D: drives to the microwave from camera images, heats the bread and serves the plate at the dining table
     ├── r1d-fold-clothes/     # shirt folding on R1-D: measures the cloth edges from head and wrist images and folds a flat T-shirt in four steps
+    ├── r1d-plates-to-counter/ # plates to counter on R1-D: picks three plates off the table with a two-handed side pinch, turns 180° and lays each flat on the counter behind
+    ├── r1d-meeting-room-tidy/ # meeting room tidy on R1-D: opens the door, patrols the table, puts pens, bottles, the remote and brochures in place, switches off the light and closes the door
     ├── r17a-marker-sort/     # marker sorting on R1-7a: puts scattered markers back into the box in colour-number order
     ├── r17a-bathroom-tidy/   # bathroom counter tidy on R1-7a: with the wrist camera only, puts brushes into cups and stands bottles upright
     ├── r17a-three-cups/      # R1-7a follows the shuffle and points to the cup hiding the ball

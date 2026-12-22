@@ -1,0 +1,13 @@
+# Install from this skill directory: python -m pip install -r requirements.txt
+# Robot side (NX, inside the vendor environment): the 2026-12-04 run used the vendor environment shipped on the NX
+# (R1_NX_ENV_SH in .env names it when it has to be sourced before a command; empty = the NX environment is ready as it is).
+numpy                 # all task modules
+scipy                 # inverse kinematics (least_squares), lidar registration
+opencv-python         # perception (src/mrsee.py); the NX stack ships its own cv2
+# unitree_sdk2py      # src/r1ctl_ff.py, src/temps.py; on the NX it comes from the vendor environment.
+#                     # Elsewhere: unitree_sdk2py @ git+https://github.com/unitreerobotics/unitree_sdk2_python.git
+
+# Laptop side:
+paramiko              # scripts/nx.py, nx_get.py, nx_put.py, mrd.py, mrf.py (SSH to the NX)
+
+# Offline checks (tests/check_package.py): Python 3 with the three robot-side packages above; no camera, no network.

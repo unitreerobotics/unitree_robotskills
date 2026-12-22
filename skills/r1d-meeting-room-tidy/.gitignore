@@ -1,0 +1,13 @@
+.env
+.ruff_cache/
+.pytest_cache/
+peek/
+runs/
+pics/
+.deploy_*.tgz
+__pycache__/
+*.pyc
+tests/.home/
+tests/.lock
+# saved sites (room save NAME): directories only, so config/.gitkeep stays
+config/*/

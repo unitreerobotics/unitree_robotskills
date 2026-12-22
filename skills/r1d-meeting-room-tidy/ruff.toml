@@ -1,0 +1,27 @@
+# Ruff settings for this skill package, for every file below this directory.
+#
+# `src/` is the robot-side code as it ran on the robot, with only the paths changed for this package, and
+# `tests/offline/` replaces the controller client and the head camera with stand-ins. Both stay as close to the code
+# that ran as possible, so the dead locals pyflakes finds in them are left alone (F841) rather than edited: they are in
+# the original code and do not change behaviour. The imports in tests/offline/run.py are not unused - importing them
+# installs the stand-ins in sys.modules before src/mr.py runs.
+# Everything else only has to pass pyflakes (F): undefined or shadowed names, unused imports and variables.
+#
+# `ruff format` skips this package: the robot-side files keep their original formatting, so they can be compared with
+# the copy on the robot.
+
+[lint]
+select = ["F"]
+
+[lint.per-file-ignores]
+# src/mr.py is the 2026-12-04 file as it ran: its dead locals (F841) and the two imports that only some verbs use
+# (`json` at the top, `cv2` inside `view` / `floor`) are in that code and are left alone.
+"src/mr.py" = ["F841", "F401", "F541"]
+"src/mrarm.py" = ["F841"]
+"src/mrdoor.py" = ["F841"]
+"src/mrmap.py" = ["F841"]
+"src/sc.py" = ["F401"]             # `import r1c` is the robot's controller client, kept as it ran
+"tests/offline/run.py" = ["F401"]  # cams / r1c are imported for their side effect: they install the stand-ins
+
+[format]
+exclude = ["*"]

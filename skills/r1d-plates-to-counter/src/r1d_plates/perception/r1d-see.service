@@ -1,0 +1,24 @@
+[Unit]
+# Packaged variant of the r1d-see unit that ran on 2026-11-14 (that one ran ~/r1see/see.py, the same code).
+# Install only if you want the perception loop to run from the package:  sudo cp r1d-see.service /etc/systemd/system/
+# then  sudo systemctl daemon-reload && sudo systemctl restart r1d-see . Paths assume the package at ~/r1d_plates (deploy.sh).
+Description=R1-D head perception loop (r1see --loop, ~1 Hz): plates/desk -> ~/r1see/latest.json + dashboard POST /overlay. Read-only, never commands motion. Single consumer of the head RTP streams UDP 5002/5003.
+After=network-online.target r1d-camera-autostart.service r1d-pov.service
+Wants=network-online.target r1d-pov.service
+
+[Service]
+Type=simple
+User=unitree
+Group=unitree
+# 2026-12-11: systemd-analyze verify rejects a ~ path here ("path is not absolute"); %h = home of User= (unitree).
+# The ~ inside ExecStart is expanded by /bin/bash, not by systemd, so it stays.
+WorkingDirectory=%h/r1see
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/bin/bash -c 'source ~/r1d_s5/env.sh >/dev/null 2>&1; unset R1D_ARM_LOWCMD; export PYTHONPATH=~/r1d_plates/src$${PYTHONPATH:+:$$PYTHONPATH}; exec python -u -m r1d_plates.perception.see --loop'
+Restart=always
+RestartSec=3
+TimeoutStopSec=15
+Nice=5
+
+[Install]
+WantedBy=multi-user.target
