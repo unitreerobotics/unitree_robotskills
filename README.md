@@ -12,7 +12,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License"></a>
     <a href="#demo"><img src="https://img.shields.io/badge/Robots-R1--D%20%7C%20R1--7a%20%7C%20G1--D%20%7C%20...-black" alt="Robots"></a>
     <a href="#skills"><img src="https://img.shields.io/badge/Models-DeepSeek%20%7C%20Qwen%20%7C%20Claude%20%7C%20GPT%20%7C%20...-6A5ACD" alt="Models"></a>
-    <a href="skills/"><img src="https://img.shields.io/badge/Skills-13-2E8B57" alt="Skills"></a>
+    <a href="skills/"><img src="https://img.shields.io/badge/Skills-14-2E8B57" alt="Skills"></a>
   </p>
 </div>
 
@@ -21,11 +21,11 @@
 ## 1. Highlights
 
 1. **Ready to use**: a skill consists of a `SKILL.md` and its code tools. Connect it to an agent and it runs.
-2. **Tested on real robots**: see the [video demos](#demo) and the validation note below the [skill list](#skills).
+2. **Tested on real robots**: see the [video demos](#demo) and the [skill list](#skills).
 3. **Several robots**: supports [R1-D](https://www.unitree.com/R1-D), [R1-7a](https://www.unitree.com/R1-7a), [G1-D](https://www.unitree.com/G1-D) and more; click a model to open its product page.
 4. **Several models**: supports DeepSeek, Qwen, Claude, GPT and other model families.
 5. **Several agent harnesses**: supports DeepSeek-Harness, Claude Code, Codex and other agent harnesses.
-6. **Many tasks, with room for more**: 13 skills across 10 kinds of task, with more to come, for hands-on trials, embodied AI research and real-world validation.
+6. **Many tasks, with room for more**: 14 skills across 11 kinds of task, with more to come, for hands-on trials, embodied AI research and real-world validation.
 
 <p align="center">
   <img src="assets/architecture.png" alt="RobotSkills architecture: agent harnesses and models on top, the Unitree RobotSkills library in the middle, and the R1-D, R1-7a and G1-D robots below" width="100%">
@@ -44,6 +44,8 @@
 <p align="center">
   <a href="https://www.youtube.com/watch?v=-fgTYV2K5ZQ" target="_blank"><b>▶ Watch the full demo on YouTube</b></a>
 </p>
+
+### Task Demos
 
 <table>
   <tr>
@@ -117,14 +119,31 @@
   </tr>
 </table>
 
-The full video includes all task demos. Demos are sped up, and part of the waiting time for model reasoning and network requests has been trimmed.
+Some demos are sped up or trimmed to shorten waits for model responses and network requests.
+
+### Real-Time Robot Control
+
+<table>
+  <tr>
+    <td align="center" colspan="2" width="33%">
+      <img src="assets/preview_three_cups_r17a.webp" alt="Three-cup shell game" width="100%">
+      <p><b>Three-cup shell game</b><br>R1-7a (GPT-6.1 Terra)</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <p><b>More coming soon…</b></p>
+    </td>
+    <td colspan="2" width="33%"></td>
+  </tr>
+</table>
 
 <a id="skills"></a>
 
 ## 3. Skills
 
+### Task Skills
+
 <table>
-  <tr><th>Task</th><th>Skill</th><th>Robot</th><th>Model</th></tr>
+  <tr><th width="220">Task</th><th width="200">Skill</th><th width="130">Robot</th><th width="190">Model</th></tr>
   <tr><td>Navigation</td><td><a href="skills/g1d-r1d-navigation/README.md">g1d-r1d-navigation</a></td><td>R1-D / G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>Painting</td><td><a href="skills/r1d-draw/README.md">r1d-draw</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>Chinese chess</td><td><a href="skills/r1d-chess/README.md">r1d-chess</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
@@ -141,7 +160,13 @@ The full video includes all task demos. Demos are sped up, and part of the waiti
   <tr><td colspan="4" align="center">More coming soon…</td></tr>
 </table>
 
-End-to-end hardware validation of the combined bedroom routine is pending.
+### Real-Time Robot Control
+
+<table>
+  <tr><th width="220">Task</th><th width="200">Skill</th><th width="130">Robot</th><th width="190">Model</th></tr>
+  <tr><td>Three-cup shell game</td><td><a href="skills/r17a-three-cups/README.md">r17a-three-cups</a></td><td>R1-7a</td><td>GPT-6.1 Terra</td></tr>
+  <tr><td colspan="4" align="center">More coming soon…</td></tr>
+</table>
 
 ## 4. Quick Start
 
@@ -178,6 +203,7 @@ unitree_robotskills/
     ├── r1d-fold-clothes/     # shirt folding on R1-D: measures the cloth edges from head and wrist images and folds a flat T-shirt in four steps
     ├── r17a-marker-sort/     # marker sorting on R1-7a: puts scattered markers back into the box in colour-number order
     ├── r17a-bathroom-tidy/   # bathroom counter tidy on R1-7a: with the wrist camera only, puts brushes into cups and stands bottles upright
+    ├── r17a-three-cups/      # R1-7a follows the shuffle and points to the cup hiding the ball
     ├── g1d-draw/             # painting on G1-D: plans strokes from a reference image, measures the paper, then paints
     ├── g1d-chess/            # Chinese chess on G1-D: reads the board, picks a move with an engine, moves pieces with either hand
     ├── g1d-gomoku/           # Gomoku on G1-D: reads the board from four cameras, picks a point, then picks and places the stone

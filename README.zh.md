@@ -12,7 +12,7 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License"></a>
     <a href="#demo"><img src="https://img.shields.io/badge/Robots-R1--D%20%7C%20R1--7a%20%7C%20G1--D%20%7C%20...-black" alt="Robots"></a>
     <a href="#skills"><img src="https://img.shields.io/badge/Models-DeepSeek%20%7C%20Qwen%20%7C%20Claude%20%7C%20GPT%20%7C%20...-6A5ACD" alt="Models"></a>
-    <a href="skills/"><img src="https://img.shields.io/badge/Skills-13-2E8B57" alt="Skills"></a>
+    <a href="skills/"><img src="https://img.shields.io/badge/Skills-14-2E8B57" alt="Skills"></a>
   </p>
 </div>
 
@@ -21,11 +21,11 @@
 ## 1. 核心特点
 
 1. **开箱即用**：技能由 `SKILL.md` 与相关代码工具构成，接入 Agent 就能执行。
-2. **真机实测**：查看[视频演示](#demo)及[技能列表](#skills)下方的验证说明。
+2. **真机实测**：查看[视频演示](#demo)和[技能列表](#skills)。
 3. **多款机器人**：支持 [R1-D](https://www.unitree.com/cn/R1-D)、[R1-7a](https://www.unitree.com/cn/R1-7a)、[G1-D](https://www.unitree.com/cn/G1-D) 等，点击型号可查看产品介绍。
 4. **多种模型**：支持 DeepSeek、Qwen、Claude、GPT 等系列模型。
 5. **多种 Agent 框架**：支持 DeepSeek-Harness、Claude Code、Codex 等 Agent 框架。
-6. **多种任务，持续扩展**：现有 13 个技能、10 类任务，并会持续增加；可用于上手体验、具身智能研究和落地验证。
+6. **多种任务，持续扩展**：现有 14 个技能、11 类任务，并会持续增加；可用于上手体验、具身智能研究和落地验证。
 
 <p align="center">
   <img src="assets/architecture.zh.png" alt="RobotSkills 架构图：上层是 Agent 框架与模型，中间是 Unitree RobotSkills 技能库，下层是 R1-D、R1-7a 与 G1-D 机器人" width="100%">
@@ -44,6 +44,8 @@
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1MRCtzHEDW/" target="_blank"><b>▶ 在哔哩哔哩观看完整演示</b></a>
 </p>
+
+### 任务演示
 
 <table>
   <tr>
@@ -117,14 +119,31 @@
   </tr>
 </table>
 
-完整视频包含以上全部任务演示。演示视频有加速，并剪去了部分模型思考和网络请求的等待时间。
+部分演示做了加速或剪去了模型推理和网络请求的等待时间。
+
+### 实时机器人控制
+
+<table>
+  <tr>
+    <td align="center" colspan="2" width="33%">
+      <img src="assets/preview_three_cups_r17a.webp" alt="三杯猜球" width="100%">
+      <p><b>三杯猜球</b><br>R1-7a（GPT-6.1 Terra）</p>
+    </td>
+    <td align="center" colspan="2" width="33%">
+      <p><b>持续更新中…</b></p>
+    </td>
+    <td colspan="2" width="33%"></td>
+  </tr>
+</table>
 
 <a id="skills"></a>
 
 ## 3. 技能列表
 
+### 任务技能
+
 <table>
-  <tr><th>任务</th><th>技能</th><th>机器人</th><th>模型</th></tr>
+  <tr><th width="220">任务</th><th width="200">技能</th><th width="130">机器人</th><th width="190">模型</th></tr>
   <tr><td>自主导航</td><td><a href="skills/g1d-r1d-navigation/README.zh.md">g1d-r1d-navigation</a></td><td>R1-D / G1-D</td><td>GPT6-Astra</td></tr>
   <tr><td>绘画</td><td><a href="skills/r1d-draw/README.zh.md">r1d-draw</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
   <tr><td>中国象棋</td><td><a href="skills/r1d-chess/README.zh.md">r1d-chess</a></td><td>R1-D</td><td>Claude Fable 5.2</td></tr>
@@ -141,7 +160,13 @@
   <tr><td colspan="4" align="center">持续更新中…</td></tr>
 </table>
 
-整套卧室整理流程的端到端真机验证尚未完成。
+### 实时机器人控制
+
+<table>
+  <tr><th width="220">任务</th><th width="200">技能</th><th width="130">机器人</th><th width="190">模型</th></tr>
+  <tr><td>三杯猜球</td><td><a href="skills/r17a-three-cups/README.zh.md">r17a-three-cups</a></td><td>R1-7a</td><td>GPT-6.1 Terra</td></tr>
+  <tr><td colspan="4" align="center">持续更新中…</td></tr>
+</table>
 
 ## 4. 快速上手
 
@@ -178,6 +203,7 @@ unitree_robotskills/
     ├── r1d-fold-clothes/     # R1-D 叠衣：从头腕图像量出衣服边缘，分四步折叠平铺的短袖上衣
     ├── r17a-marker-sort/     # R1-7a 马克笔整理：把散落的马克笔按颜色编号插回笔盒
     ├── r17a-bathroom-tidy/   # R1-7a 洗漱台整理：仅凭腕部相机把牙具放回杯中、瓶子立回原位
+    ├── r17a-three-cups/      # R1-7a 三杯猜球，跟随换位的杯子并指向藏球杯
     ├── g1d-draw/             # G1-D 绘画：按参考图规划笔画、测量纸面，再执行作画
     ├── g1d-chess/            # G1-D 中国象棋：看图识别棋局、引擎选着，左右手抓放走子
     ├── g1d-gomoku/           # G1-D 五子棋：四路相机识别棋局，自主选点并抓取落子
