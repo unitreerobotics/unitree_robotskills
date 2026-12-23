@@ -16,7 +16,7 @@ Agent 的工作流程见 [SKILL.zh.md](SKILL.zh.md)。
 - 手臂的每个动作都基于 R1-D 官方 URDF 做 IK 规划，并检查不会碰到机器人自身。
 
 <p align="center">
-  <a href="https://www.bilibili.com/video/BV1MRCtzHEDW/"><img src="../../assets/preview_microwave_bread.zh.webp" alt="演示：完整一轮" width="100%"></a><br>
+  <a href="https://www.bilibili.com/video/BV1MRCtzHEDW/"><img src="../../assets/r1d-microwave-bread/preview.zh.webp" alt="演示：完整一轮" width="100%"></a><br>
   <sub>完整一轮（加速播放），点击看视频。</sub>
 </p>
 

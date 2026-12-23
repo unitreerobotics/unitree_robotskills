@@ -11,4 +11,4 @@ Load this directory in an Agent Skills client and invoke `/r1d-tidy-bedroom`. Fo
 5. [Open the curtain](subskills/r1d-open-curtain/SKILL.md)
 6. [Put an empty bottle in the bin](subskills/r1d-put-empty-bottle-in-bin/SKILL.md)
 
-[![Tidy the bedroom](../../assets/preview_tidy_bedroom_r1d.webp)](../../assets/demo_tidy_bedroom_r1d.mp4)
+[![Tidy the bedroom](../../assets/r1d-tidy-bedroom/preview.webp)](../../assets/r1d-tidy-bedroom/demo.mp4)

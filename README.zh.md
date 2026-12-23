@@ -28,7 +28,7 @@
 6. **多种任务，持续扩展**：现有 16 个技能、13 类任务，并会持续增加；可用于上手体验、具身智能研究和落地验证。
 
 <p align="center">
-  <img src="assets/architecture.zh.png" alt="RobotSkills 架构图：上层是 Agent 框架与模型，中间是 Unitree RobotSkills 技能库，下层是 R1-D、R1-7a 与 G1-D 机器人" width="100%">
+  <img src="assets/shared/architecture.zh.png" alt="RobotSkills 架构图：上层是 Agent 框架与模型，中间是 Unitree RobotSkills 技能库，下层是 R1-D、R1-7a 与 G1-D 机器人" width="100%">
 </p>
 
 <a id="demo"></a>
@@ -37,7 +37,7 @@
 
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1MRCtzHEDW/" target="_blank">
-    <img src="assets/demo_cover.zh.webp" alt="Unitree RobotSkills 全面开源 持续更新" width="100%">
+    <img src="assets/shared/demo_cover.zh.webp" alt="Unitree RobotSkills 全面开源 持续更新" width="100%">
   </a>
 </p>
 
@@ -50,81 +50,80 @@
 <table>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_navigation.zh.webp" alt="R1-D 自主导航" width="100%">
+      <img src="assets/g1d-r1d-navigation/preview.zh.webp" alt="R1-D 自主导航" width="100%">
       <p><b>自主导航</b><br>R1-D（GPT6-Astra）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_draw_r1d.webp" alt="R1-D 绘画" width="100%">
+      <img src="assets/r1d-draw/preview.webp" alt="R1-D 绘画" width="100%">
       <p><b>绘画</b><br>R1-D（Fable5.2）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_gomoku_r1d.webp" alt="R1-D 五子棋" width="100%">
+      <img src="assets/r1d-gomoku/preview.webp" alt="R1-D 五子棋" width="100%">
       <p><b>五子棋</b><br>R1-D（Fable5.2）</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_chess_r1d.webp" alt="R1-D 中国象棋" width="100%">
+      <img src="assets/r1d-chess/preview.webp" alt="R1-D 中国象棋" width="100%">
       <p><b>中国象棋</b><br>R1-D（Fable5.2）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_sandwich_r1d.webp" alt="R1-D 三明治制作" width="100%">
+      <img src="assets/r1d-sandwich/preview.webp" alt="R1-D 三明治制作" width="100%">
       <p><b>三明治制作</b><br>R1-D（Fable5.2）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_tidy_bedroom_r1d.mp4"><img src="assets/preview_tidy_bedroom_r1d.webp" alt="整理卧室" width="100%"></a>
+      <a href="assets/r1d-tidy-bedroom/demo.mp4"><img src="assets/r1d-tidy-bedroom/preview.webp" alt="整理卧室" width="100%"></a>
       <p><b>整理卧室</b><br>R1-D (Fable5.2)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_microwave_bread.zh.webp" alt="R1-D 微波炉加热面包" width="100%">
+      <img src="assets/r1d-microwave-bread/preview.zh.webp" alt="R1-D 微波炉加热面包" width="100%">
       <p><b>微波炉加热面包</b><br>R1-D（Fable5.2）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_fold_cloth_r1d.webp" alt="R1-D 叠衣" width="100%">
+      <img src="assets/r1d-fold-clothes/preview.webp" alt="R1-D 叠衣" width="100%">
       <p><b>叠衣</b><br>R1-D（Fable5.2）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_marker_sort.zh.webp" alt="R1-7a 马克笔整理" width="100%">
+      <img src="assets/r17a-marker-sort/preview.zh.webp" alt="R1-7a 马克笔整理" width="100%">
       <p><b>马克笔整理</b><br>R1-7a（Fable5.2）</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_bathroom_tidy.zh.webp" alt="R1-7a 洗漱台整理" width="100%">
+      <img src="assets/r17a-bathroom-tidy/preview.zh.webp" alt="R1-7a 洗漱台整理" width="100%">
       <p><b>洗漱台整理</b><br>R1-7a（Fable5.2）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_draw.webp" alt="G1-D 绘画" width="100%">
+      <img src="assets/g1d-draw/preview.webp" alt="G1-D 绘画" width="100%">
       <p><b>绘画</b><br>G1-D（GPT6-Astra）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_gomoku.webp" alt="G1-D 五子棋" width="100%">
+      <img src="assets/g1d-gomoku/preview.webp" alt="G1-D 五子棋" width="100%">
       <p><b>五子棋</b><br>G1-D（GPT6-Astra）</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_chess.webp" alt="G1-D 中国象棋" width="100%">
+      <img src="assets/g1d-chess/preview.webp" alt="G1-D 中国象棋" width="100%">
       <p><b>中国象棋</b><br>G1-D（GPT6-Astra）</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_fold_cloth_g1d.webp" alt="G1-D 叠衣" width="100%">
+      <img src="assets/g1d-fold-cloth/preview.webp" alt="G1-D 叠衣" width="100%">
       <p><b>叠衣</b><br>G1-D（Gemini4-Neon）</p>
     </td>
-    <td colspan="2" width="33%"></td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/r1d-plates-to-counter/demo.mp4"><img src="assets/r1d-plates-to-counter/preview.webp" alt="R1-D 端盘子" width="100%"></a>
+      <p><b>端盘子</b><br>R1-D（Fable5.2）</p>
+    </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_plates_r1d.mp4"><img src="assets/preview_plates_r1d.webp" alt="R1-D 端盘子" width="100%"></a>
-      <p><b>端盘子</b><br>R1-D（Fable5.2）</p>
-    </td>
-    <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_meeting_room_r1d.mp4"><img src="assets/preview_meeting_room_r1d.webp" alt="R1-D 会议室整理" width="100%"></a>
+      <a href="assets/r1d-meeting-room-tidy/demo.mp4"><img src="assets/r1d-meeting-room-tidy/preview.webp" alt="R1-D 会议室整理" width="100%"></a>
       <p><b>会议室整理</b><br>R1-D（Fable5.2）</p>
     </td>
-    <td align="center" colspan="2" width="33%">
+    <td align="center" colspan="4" width="67%">
       <p><b>持续更新中…</b></p>
     </td>
   </tr>
@@ -137,13 +136,12 @@
 <table>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_three_cups_r17a.zh.webp" alt="三杯猜球" width="100%">
+      <img src="assets/r17a-three-cups/preview.zh.webp" alt="三杯猜球" width="100%">
       <p><b>三杯猜球</b><br>R1-7a（GPT-6.1 Terra）</p>
     </td>
-    <td align="center" colspan="2" width="33%">
+    <td align="center" colspan="4" width="67%">
       <p><b>持续更新中…</b></p>
     </td>
-    <td colspan="2" width="33%"></td>
   </tr>
 </table>
 
@@ -203,7 +201,9 @@
 ```text
 unitree_robotskills/
 ├── README.md / README.zh.md / LICENSE
-├── assets/                   # 演示封面、预览图与架构图
+├── assets/
+│   ├── shared/               # 演示封面与架构图
+│   └── <robot>-<task>/      # 各技能的 WebP 预览图与可选的 MP4 演示视频
 ├── docs/
 │   └── skill-conventions.md  # 技能规范与约定
 └── skills/

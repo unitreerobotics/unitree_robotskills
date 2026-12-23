@@ -11,4 +11,4 @@
 5. [打开窗帘](subskills/r1d-open-curtain/SKILL.zh.md)
 6. [空瓶入桶](subskills/r1d-put-empty-bottle-in-bin/SKILL.zh.md)
 
-[![整理卧室](../../assets/preview_tidy_bedroom_r1d.webp)](../../assets/demo_tidy_bedroom_r1d.mp4)
+[![整理卧室](../../assets/r1d-tidy-bedroom/preview.webp)](../../assets/r1d-tidy-bedroom/demo.mp4)

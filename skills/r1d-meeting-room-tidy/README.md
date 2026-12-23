@@ -23,9 +23,9 @@ Which of these a room has is read from the pictures: the agent does what it sees
 
 ## Demo
 
-[assets/demo_meeting_room_r1d.mp4](../../assets/demo_meeting_room_r1d.mp4) (4 min 30 s, 1280×720, 60 fps). A recorded run, cut from handheld footage: the waits are cut out, the camera position differences are spread out as pans, no frame is skipped where there is motion, and the speed is shown at the bottom right. Preview picture: [assets/preview_meeting_room_r1d.webp](../../assets/preview_meeting_room_r1d.webp).
+[assets/r1d-meeting-room-tidy/demo.mp4](../../assets/r1d-meeting-room-tidy/demo.mp4) (4 min 30 s, 832×468, 60 fps). A recorded run, cut from handheld footage: the waits are cut out, the camera position differences are spread out as pans, no frame is skipped where there is motion, and the speed is shown at the bottom right. Preview picture: [assets/r1d-meeting-room-tidy/preview.webp](../../assets/r1d-meeting-room-tidy/preview.webp).
 
-**These two files are not in this skill directory**: they are in the repository's `assets/` directory, two levels up (`../../assets/`; the video is 27 MB). Copy them next to the skill, or change the two links, if the package is published on its own.
+Both files are in `../../assets/r1d-meeting-room-tidy/`. The video is about 9.1 MB. If you publish the skill separately, include both files and update the links.
 
 ## Hardware and software
 

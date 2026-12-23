@@ -7,7 +7,7 @@ The agent workflow is in [SKILL.md](SKILL.md).
 An R1-D wheeled humanoid with two Dex1 grippers takes the full task in one go. It drives to the microwave, opens the door, takes the bread plate from the worktop, puts it in, closes the door and starts heating. One minute later it opens the door, takes the plate out, closes the door, drives to the dining table and sets the plate down. The agent drives the base by looking at the head camera; the hand work runs as nine fixed steps. Every step measures the microwave, its door and the plate from head images by fitting a model of them, with no depth camera. Every arm motion is planned with IK on the R1-D's own URDF and checked against the robot's own body.
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=-fgTYV2K5ZQ"><img src="../../assets/preview_microwave_bread.webp" alt="Demo: a full run" width="100%"></a><br>
+  <a href="https://www.youtube.com/watch?v=-fgTYV2K5ZQ"><img src="../../assets/r1d-microwave-bread/preview.webp" alt="Demo: a full run" width="100%"></a><br>
   <sub>A full run, sped up. Click for the video.</sub>
 </p>
 

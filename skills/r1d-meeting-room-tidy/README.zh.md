@@ -23,9 +23,9 @@
 
 ## 演示
 
-[assets/demo_meeting_room_r1d.mp4](../../assets/demo_meeting_room_r1d.mp4)（4 分 30 秒，1280×720，60 帧）。一趟录下来的运行，从手持跟拍剪成：等待剪掉、机位差摊成平移、有动作的片段一帧不跳，倍速标在右下角。预览图 [assets/preview_meeting_room_r1d.webp](../../assets/preview_meeting_room_r1d.webp)。
+[assets/r1d-meeting-room-tidy/demo.mp4](../../assets/r1d-meeting-room-tidy/demo.mp4)（4 分 30 秒，832×468，60 帧）。一趟录下来的运行，从手持跟拍剪成：等待剪掉、机位差摊成平移、有动作的片段一帧不跳，倍速标在右下角。预览图 [assets/r1d-meeting-room-tidy/preview.webp](../../assets/r1d-meeting-room-tidy/preview.webp)。
 
-**这两个文件不在本 skill 目录里**：它们在仓库的 `assets/` 目录下，本目录往上两级（`../../assets/`；视频 27 MB）。单独发布这个包时，把它们拷到 skill 旁边，或改掉这两个链接。
+这两个文件位于 `../../assets/r1d-meeting-room-tidy/`，其中视频约 9.1 MB。单独发布技能包时，请一起复制这两个文件并更新链接。
 
 ## 硬件和软件
 

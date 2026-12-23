@@ -10,7 +10,7 @@ On 2026-11-14 the real robot placed all three plates in a single take: 64 minute
 
 ## Demo
 
-[`../../assets/demo_plates_r1d.mp4`](../../assets/demo_plates_r1d.mp4) (52 s, variable speed: fine manipulation about ×12, moving about ×20, waiting much faster; the speed is shown at the bottom right of the main picture). Third-person view with a head-camera inset, a progress panel and the run log. This is the 3/3 take of 2026-11-14; a failed first docking attempt on the pink plate (about 7.5 min) is cut out, so the end card says 57 min instead of 64.
+[`../../assets/r1d-plates-to-counter/demo.mp4`](../../assets/r1d-plates-to-counter/demo.mp4) (52 s, variable speed: fine manipulation about ×12, moving about ×20, waiting much faster; the speed is shown at the bottom right of the main picture). Third-person view with a head-camera inset, a progress panel and the run log. This is the 3/3 take of 2026-11-14; a failed first docking attempt on the pink plate (about 7.5 min) is cut out, so the end card says 57 min instead of 64.
 
 Wrist-camera view just before closing:
 

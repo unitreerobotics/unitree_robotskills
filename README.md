@@ -28,7 +28,7 @@
 6. **Many tasks, with room for more**: 16 skills across 13 kinds of task, with more to come, for hands-on trials, embodied AI research and real-world validation.
 
 <p align="center">
-  <img src="assets/architecture.png" alt="RobotSkills architecture: agent harnesses and models on top, the Unitree RobotSkills library in the middle, and the R1-D, R1-7a and G1-D robots below" width="100%">
+  <img src="assets/shared/architecture.png" alt="RobotSkills architecture: agent harnesses and models on top, the Unitree RobotSkills library in the middle, and the R1-D, R1-7a and G1-D robots below" width="100%">
 </p>
 
 <a id="demo"></a>
@@ -37,7 +37,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=-fgTYV2K5ZQ" target="_blank">
-    <img src="assets/demo_cover.webp" alt="Unitree RobotSkills: Fully Open-Sourced, Continuously Updated" width="100%">
+    <img src="assets/shared/demo_cover.webp" alt="Unitree RobotSkills: Fully Open-Sourced, Continuously Updated" width="100%">
   </a>
 </p>
 
@@ -50,81 +50,80 @@
 <table>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_navigation.webp" alt="Navigation on R1-D" width="100%">
+      <img src="assets/g1d-r1d-navigation/preview.webp" alt="Navigation on R1-D" width="100%">
       <p><b>Navigation</b><br>R1-D (GPT6-Astra)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_draw_r1d.webp" alt="Painting on R1-D" width="100%">
+      <img src="assets/r1d-draw/preview.webp" alt="Painting on R1-D" width="100%">
       <p><b>Painting</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_gomoku_r1d.webp" alt="Gomoku on R1-D" width="100%">
+      <img src="assets/r1d-gomoku/preview.webp" alt="Gomoku on R1-D" width="100%">
       <p><b>Gomoku</b><br>R1-D (Fable5.2)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_chess_r1d.webp" alt="Chinese chess on R1-D" width="100%">
+      <img src="assets/r1d-chess/preview.webp" alt="Chinese chess on R1-D" width="100%">
       <p><b>Chinese chess</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_sandwich_r1d.webp" alt="Sandwich making on R1-D" width="100%">
+      <img src="assets/r1d-sandwich/preview.webp" alt="Sandwich making on R1-D" width="100%">
       <p><b>Sandwich making</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_tidy_bedroom_r1d.mp4"><img src="assets/preview_tidy_bedroom_r1d.webp" alt="Tidy the bedroom" width="100%"></a>
+      <a href="assets/r1d-tidy-bedroom/demo.mp4"><img src="assets/r1d-tidy-bedroom/preview.webp" alt="Tidy the bedroom" width="100%"></a>
       <p><b>Tidy the bedroom</b><br>R1-D (Fable5.2)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_microwave_bread.webp" alt="Microwave bread heating on R1-D" width="100%">
+      <img src="assets/r1d-microwave-bread/preview.webp" alt="Microwave bread heating on R1-D" width="100%">
       <p><b>Microwave bread heating</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_fold_cloth_r1d.webp" alt="Shirt folding on R1-D" width="100%">
+      <img src="assets/r1d-fold-clothes/preview.webp" alt="Shirt folding on R1-D" width="100%">
       <p><b>Shirt folding</b><br>R1-D (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_marker_sort.webp" alt="Marker sorting on R1-7a" width="100%">
+      <img src="assets/r17a-marker-sort/preview.webp" alt="Marker sorting on R1-7a" width="100%">
       <p><b>Marker sorting</b><br>R1-7a (Fable5.2)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_bathroom_tidy.webp" alt="Bathroom counter tidy on R1-7a" width="100%">
+      <img src="assets/r17a-bathroom-tidy/preview.webp" alt="Bathroom counter tidy on R1-7a" width="100%">
       <p><b>Bathroom counter tidy</b><br>R1-7a (Fable5.2)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_draw.webp" alt="Painting on G1-D" width="100%">
+      <img src="assets/g1d-draw/preview.webp" alt="Painting on G1-D" width="100%">
       <p><b>Painting</b><br>G1-D (GPT6-Astra)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_gomoku.webp" alt="Gomoku on G1-D" width="100%">
+      <img src="assets/g1d-gomoku/preview.webp" alt="Gomoku on G1-D" width="100%">
       <p><b>Gomoku</b><br>G1-D (GPT6-Astra)</p>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_chess.webp" alt="Chinese chess on G1-D" width="100%">
+      <img src="assets/g1d-chess/preview.webp" alt="Chinese chess on G1-D" width="100%">
       <p><b>Chinese chess</b><br>G1-D (GPT6-Astra)</p>
     </td>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_fold_cloth_g1d.webp" alt="Shirt folding on G1-D" width="100%">
+      <img src="assets/g1d-fold-cloth/preview.webp" alt="Shirt folding on G1-D" width="100%">
       <p><b>Shirt folding</b><br>G1-D (Gemini4-Neon)</p>
     </td>
-    <td colspan="2" width="33%"></td>
+    <td align="center" colspan="2" width="33%">
+      <a href="assets/r1d-plates-to-counter/demo.mp4"><img src="assets/r1d-plates-to-counter/preview.webp" alt="Plates to counter on R1-D" width="100%"></a>
+      <p><b>Plates to counter</b><br>R1-D (Fable5.2)</p>
+    </td>
   </tr>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_plates_r1d.mp4"><img src="assets/preview_plates_r1d.webp" alt="Plates to counter on R1-D" width="100%"></a>
-      <p><b>Plates to counter</b><br>R1-D (Fable5.2)</p>
-    </td>
-    <td align="center" colspan="2" width="33%">
-      <a href="assets/demo_meeting_room_r1d.mp4"><img src="assets/preview_meeting_room_r1d.webp" alt="Meeting room tidy on R1-D" width="100%"></a>
+      <a href="assets/r1d-meeting-room-tidy/demo.mp4"><img src="assets/r1d-meeting-room-tidy/preview.webp" alt="Meeting room tidy on R1-D" width="100%"></a>
       <p><b>Meeting room tidy</b><br>R1-D (Fable5.2)</p>
     </td>
-    <td align="center" colspan="2" width="33%">
+    <td align="center" colspan="4" width="67%">
       <p><b>More coming soon…</b></p>
     </td>
   </tr>
@@ -137,13 +136,12 @@ Some demos are sped up or trimmed to shorten waits for model responses and netwo
 <table>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_three_cups_r17a.webp" alt="Three-cup shell game" width="100%">
+      <img src="assets/r17a-three-cups/preview.webp" alt="Three-cup shell game" width="100%">
       <p><b>Three-cup shell game</b><br>R1-7a (GPT-6.1 Terra)</p>
     </td>
-    <td align="center" colspan="2" width="33%">
+    <td align="center" colspan="4" width="67%">
       <p><b>More coming soon…</b></p>
     </td>
-    <td colspan="2" width="33%"></td>
   </tr>
 </table>
 
@@ -203,7 +201,9 @@ Some demos are sped up or trimmed to shorten waits for model responses and netwo
 ```text
 unitree_robotskills/
 ├── README.md / README.zh.md / LICENSE
-├── assets/                   # demo covers, previews and architecture diagrams
+├── assets/
+│   ├── shared/               # demo covers and architecture diagrams
+│   └── <robot>-<task>/      # WebP previews and optional MP4 demos
 ├── docs/
 │   └── skill-conventions.md  # skill requirements and conventions
 └── skills/

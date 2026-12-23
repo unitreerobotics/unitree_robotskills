@@ -2,7 +2,7 @@
 
 [中文](README.zh.md) · [Skill](SKILL.md) · [Safety](safety.md)
 
-![Three-cup shell game demo](../../assets/preview_three_cups_r17a.webp)
+![Three-cup shell game demo](../../assets/r17a-three-cups/preview.webp)
 
 Hide the ball, shuffle the cups and ask the arm to point. You can correct a guess and keep playing in the same round.
 

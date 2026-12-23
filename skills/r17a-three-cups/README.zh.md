@@ -2,7 +2,7 @@
 
 [English](README.md) · [技能说明](SKILL.zh.md) · [安全说明](safety.zh.md)
 
-![三杯猜球演示](../../assets/preview_three_cups_r17a.zh.webp)
+![三杯猜球演示](../../assets/r17a-three-cups/preview.zh.webp)
 
 把球藏好，换几次杯，再问机械臂球在哪儿。猜错了可以当场纠正，接着玩。
 
