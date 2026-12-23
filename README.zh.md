@@ -137,7 +137,7 @@
 <table>
   <tr>
     <td align="center" colspan="2" width="33%">
-      <img src="assets/preview_three_cups_r17a.webp" alt="三杯猜球" width="100%">
+      <img src="assets/preview_three_cups_r17a.zh.webp" alt="三杯猜球" width="100%">
       <p><b>三杯猜球</b><br>R1-7a（GPT-6.1 Terra）</p>
     </td>
     <td align="center" colspan="2" width="33%">
